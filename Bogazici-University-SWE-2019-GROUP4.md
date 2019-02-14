@@ -10,4 +10,6 @@ Group plans to communicate through Face-to-face meetings at Campus area on **Tue
 
 [Gürkan Demir](https://github.com/bounswe/bounswe2019group4/wiki/Gürkan-Demir)
 
+[Ege Başural](https://github.com/bounswe/bounswe2019group4/wiki/Ege-Başural)
+
 #### Weekly Notes
