@@ -1,8 +1,11 @@
 # About
-  Welcome to the Group4 wiki! Run by undergraduate students who takes CmpE352 Course at Bogazici University, Group4 hereby delivers exquisite and cutting edge solutions to the available projects. You can find more info below.
+Welcome to the Group4 wiki! Run by undergraduate students who takes CmpE352 Course at Bogazici University, Group4 hereby delivers exquisite and cutting edge solutions to the available projects. You can find more info below.
 
-## Group Members
+## Communication Plan
+Group plans to communicate through Face-to-face meetings at Campus area on Tuesdays 17:00. We also have a Slack and WhatsApp groups but main online comm will be on Slack.
+
+### Group Members
 
 [Taha Korkmaz](https://github.com/bounswe/bounswe2019group4/wiki/Taha-Korkmaz)
 
-### Weekly Notes
+#### Weekly Notes
