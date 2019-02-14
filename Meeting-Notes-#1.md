@@ -34,7 +34,7 @@
 | :---:    | :---:        | :---:              | :---:          |
 |   1    | Bahadır Hocamoğlu | Create a Slack workspace | 16.02.19<br/>  @23.59 |
 | 2 | Taha Eyüp Korkmaz, Özgürcan Öztaş<br/> Baturalp Yörük | Create and edit team's Wiki page | 17.02.19<br/> @23.59 |
-| 3 | Taha Eyüp Korkmaz, Özgürcan Öztaş<br/> Baturalp Yörük | Create Communication Plan page | 17.02.19<br/> @23.59 |
+| 3 | Taha Eyüp Korkmaz,<b/> Özgürcan Öztaş<br/> Baturalp Yörük | Create Communication Plan page | 17.02.19<br/> @23.59 |
 | 4 | Ege Başural | Decide names and colors of tags | 17.02.19<br/> @23.59 |
 | 5 | Muhammed Bera Kaya<b/> Emre Demircioğlu | Modify README.md | 17.02.19<br/> @23.59 |
 | 6 | Everyone | Create your own Wiki pages | 17.02.19<br/> @23.59 |
