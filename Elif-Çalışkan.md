@@ -1,5 +1,5 @@
 # Personal
-Junior in Computer Engineering at Boğaziçi University. 
+Junior in Computer Engineering at Boğaziçi University. Minor in Electrical and Electronics Engineering.
 
 # Links
 * [LinkedIn](www.linkedin.com/in/elif-çalışkan-286993151)
