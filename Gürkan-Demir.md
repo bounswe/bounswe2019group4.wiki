@@ -1,5 +1,5 @@
 ## Personal
-Hey there, I’m Gurkan studying Computer Engineering at Bogazici University.
+Studying Computer Engineering in Bogazici University..
 
 ## Links
 * [Email](mailto:ggurkandemir@gmail.com)
