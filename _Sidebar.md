@@ -1,7 +1,6 @@
 ## Group 4
 
 * [Home](https://github.com/bounswe/bounswe2019group4/wiki)
-
 ### Team Members
 * [Taha Eyüp Korkmaz](https://github.com/bounswe/bounswe2019group4/wiki/Taha-Korkmaz)
 * [Gürkan Demir](https://github.com/bounswe/bounswe2019group4/wiki/Gürkan-Demir)
