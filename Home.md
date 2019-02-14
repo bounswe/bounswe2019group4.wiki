@@ -12,7 +12,7 @@ Group plans to communicate through Face-to-face meetings at Campus area on **Tue
 * [Taha Eyüp Korkmaz](https://github.com/bounswe/bounswe2019group4/wiki/Taha-Korkmaz)
 * [Gürkan Demir](https://github.com/bounswe/bounswe2019group4/wiki/Gürkan-Demir)
 * [Ege Başural](https://github.com/bounswe/bounswe2019group4/wiki/Ege-Başural)
-* Elif Çalışkan
+* Elif Çalışkan(https://github.com/bounswe/bounswe2019group4/wiki/Elif-%C3%87al%C4%B1%C5%9Fkan)
 * Emre Demircioğlu
 * Baturalp Yörük
 * Muhammed Bera Kaya
