@@ -1,12 +1,12 @@
 Welcome to the bounswe2019group4 wiki!
 
-# About
+## About
 Welcome to the Group4 wiki! Run by undergraduate students who takes CmpE352 Course at Bogazici University, Group4 hereby delivers exquisite and cutting edge solutions to the available projects. You can find more info below.
 
-## Communication Plan
+### Communication Plan
 Group plans to communicate through Face-to-face meetings at Campus area on **Tuesdays 17:00**. We also have a **Slack and WhatsApp** groups but main online communication will be on **Slack**.
 
-### Group Members
+### Team Members
 
 * Bahadır Hocamoğlu _(Communicator)_
 * [Baturalp Yörük](https://github.com/bounswe/bounswe2019group4/wiki/Baturalp-Yörük)
@@ -20,5 +20,5 @@ Group plans to communicate through Face-to-face meetings at Campus area on **Tue
 * [Taha Eyup Korkmaz](https://github.com/bounswe/bounswe2019group4/wiki/Taha-Korkmaz)
 
 
-#### Weekly Notes
+### Meetings
 1. [Meeting Notes #1](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%231)
