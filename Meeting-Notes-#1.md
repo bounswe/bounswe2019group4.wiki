@@ -1,7 +1,7 @@
 ## 1. Meeting Details
-* Location: Boğaziçi University, Computer Engineering Department, A3
-* Date: 14.02.19
-* Time: 17.00-18.00
+* **Location:** Boğaziçi University, Computer Engineering Department, A3
+* **Date:** 14.02.19
+* **Time:** 17.00-18.00
 ###  Participants
 * Bahadır Hocamoğlu _(Communicator)_
 * [Taha Eyüp Korkmaz](https://github.com/bounswe/bounswe2019group4/wiki/Taha-Korkmaz)
@@ -30,7 +30,7 @@
 * **3.8** Gürkan Demir has been selected to create issues according to discussed actions.
 * **3.9** README.md should be updated after every meeting.
 ## 4. Actions
-| Act.No |   Person   |      Action      |   Deadline   |
+| **Act.No** |  **Person**   |     **Action**      |   **Deadline**  |
 | :---:    | :---:        | :---:              | :---:          |
 |   1    | Bahadır Hocamoğlu | Create a Slack workspace | 15.02.19<br/>  @23.59 |
 | 2 | Taha Eyüp Korkmaz,<br/> Özgürcan Öztaş<br/> Baturalp Yörük | Create and edit team's Wiki page | 16.02.19<br/> @23.59 |
