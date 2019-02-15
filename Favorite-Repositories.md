@@ -19,6 +19,3 @@ Pandas is flexible and powerful data analysis / manipulation library for Python,
   * Also, they explained where to get it and how to install it in detail.
   * Repo has approximately 100 labels which are classified according to their usage with related colors.
   * In wiki, pages with the same subject are grouped and others are distinguished.<br/>
-
-* Cons:<br/>
-  *
