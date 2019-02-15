@@ -1,7 +1,7 @@
 ## Group 4
 
 * [Home](https://github.com/bounswe/bounswe2019group4/wiki)
-### Team Members
+### :house: Team Members
 * Bahadır Hocamoğlu _(Communicator)_
 * [Taha Eyüp Korkmaz](https://github.com/bounswe/bounswe2019group4/wiki/Taha-Korkmaz)
 * [Gürkan Demir](https://github.com/bounswe/bounswe2019group4/wiki/Gürkan-Demir)
@@ -13,9 +13,9 @@
 * [İbrahim Özgürcan Öztaş](https://github.com/bounswe/bounswe2019group4/wiki/%C4%B0brahim-%C3%96zg%C3%BCrcan-%C3%96zta%C5%9F)
 * İsmail Levent Baş
 
-### Meetings
+### :calendar: Meetings
 * [Meeting Notes #1](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%231)
-### Assignments
+### :scroll: Assignments
 * [Assignment 1](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/Assignment1.pdf)
-### Homeworks
+### :black_nib: Homeworks
 * [Favorite Repositories](https://github.com/bounswe/bounswe2019group4/wiki/Favorite-Repositories)
