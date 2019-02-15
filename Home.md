@@ -16,7 +16,7 @@ Group plans to communicate through Face-to-face meetings at Campus area on **Tue
 * Emre Demircioğlu
 * Baturalp Yörük
 * Muhammed Bera Kaya
-* İbrahim Özgürcan Öztaş
+* [İbrahim Özgürcan Öztaş](https://github.com/bounswe/bounswe2019group4/wiki/%C4%B0brahim-%C3%96zg%C3%BCrcan-%C3%96zta%C5%9F)
 * İsmail Levent Baş
 
 
