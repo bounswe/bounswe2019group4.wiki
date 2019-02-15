@@ -2,7 +2,7 @@ Undergraduate Student of Bogazici University
 
 21st Century Schizoid Man Music Enthusiast on Jazz and Prog 
 
-日本語 
+**日本語** 
 
 İt və pişik həvəskarı
 
