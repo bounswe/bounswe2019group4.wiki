@@ -1,2 +1,5 @@
-Undergraduate Student
-21Century Shzoid Man
+Undergraduate Student of Bogazici University
+
+21st Century Schizoid Man Music Enthusiast on Jazz and Prog Rock 日本語 İt və pişik həvəskarı
+
+You can find more info on my [GitHub Page](https://github.com/tahakorkmaz14)
