@@ -39,6 +39,7 @@
 | 5 | Muhammed Bera Kaya<br/> Emre Demircioğlu | Modify README.md | 16.02.19<br/> @23.59 |
 | 6 | Everyone | Create your own Wiki pages | 16.02.19<br/> @23.59 |
 | 7 | Everyone | Favorite repositories and Git research | 16.02.19<br/> @23.59 |
+| 8 | Everyone | Create and edit personal effort documents | 16.02.19<br/> @23.59 |
 
  
 
