@@ -17,7 +17,7 @@ Group plans to communicate through Face-to-face meetings at Campus area on **Tue
 * [İbrahim Özgürcan Öztaş](https://github.com/bounswe/bounswe2019group4/wiki/%C4%B0brahim-%C3%96zg%C3%BCrcan-%C3%96zta%C5%9F)
 * İsmail Levent Baş
 * Muhammed Bera Kaya
-* [Taha Eyüp Korkmaz](https://github.com/bounswe/bounswe2019group4/wiki/Taha-Korkmaz)
+* [Taha Eyup Korkmaz](https://github.com/bounswe/bounswe2019group4/wiki/Taha-Korkmaz)
 
 
 #### Weekly Notes
