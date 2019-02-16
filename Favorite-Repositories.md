@@ -78,3 +78,17 @@ A mobile app development framework that may be used in all platforms for the bes
 - Cons:<br/>
   - Debugging is sometimes challenging
   - Build can break with no reason, it is preferred that creating branches for each feature is recommended.
+
+***
+
+## [Leon](https://github.com/leon-ai/leon)
+*found by* [Baturalp Yörük](https://github.com/bounswe/bounswe2019group4/wiki/Baturalp-Yörük)<br/>
+Leon is an open-source personal assistant who can live on your server.
+- Pros:<br/>
+  - It has a very simple and easily understandable README.md file with some videos and images.
+  - It uses AI concepts, which is cool.
+  - They explained how to install and use it in detail.
+  - *Privacy matters*, you can configure Leon to talk with him **offline**. You can already text with him without any third party services.
+  - Last but not least: **open-source** is great.
+- Cons:<br/>
+  - It does not have a Wiki page
