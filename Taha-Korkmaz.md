@@ -1,6 +1,8 @@
 Undergraduate Student of Bogazici University
 
-21st Century Schizoid Man Music Enthusiast on Jazz and Prog 
+21st Century Schizoid Man
+
+Music Enthusiast on Jazz and Prog 
 
 **日本語** 
 
