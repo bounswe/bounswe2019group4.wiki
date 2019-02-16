@@ -10,7 +10,7 @@
 * [Gürkan Demir](https://github.com/bounswe/bounswe2019group4/wiki/Gürkan-Demir)
 * [İbrahim Özgürcan Öztaş](https://github.com/bounswe/bounswe2019group4/wiki/%C4%B0brahim-%C3%96zg%C3%BCrcan-%C3%96zta%C5%9F)
 * İsmail Levent Baş
-* Muhammed Bera Kaya
+* [Muhammed Bera Kaya](https://github.com/bounswe/bounswe2019group4/wiki/Muhammed-Bera-Kaya)
 * [Taha Eyup Korkmaz](https://github.com/bounswe/bounswe2019group4/wiki/Taha-Korkmaz)
 
 
