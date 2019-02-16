@@ -8,7 +8,7 @@ Group plans to communicate through Face-to-face meetings at Campus area on **Tue
 
 ### Team Members
 
-* Bahadır Hocamoğlu _(Communicator)_
+* [Bahadır Hocamoğlu](https://github.com/bounswe/bounswe2019group4/wiki/Bahad%C4%B1r-Hocamo%C4%9Flu) _(Communicator)_
 * [Baturalp Yörük](https://github.com/bounswe/bounswe2019group4/wiki/Baturalp-Yörük)
 * [Elif Çalışkan](https://github.com/bounswe/bounswe2019group4/wiki/Elif-%C3%87al%C4%B1%C5%9Fkan)
 * [Ege Başural](https://github.com/bounswe/bounswe2019group4/wiki/Ege-Başural)
