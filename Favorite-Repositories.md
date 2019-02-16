@@ -39,3 +39,21 @@ One of the most powerful UI frameworks.
 - Pros:<br/>
   - As simple as a UI framework can be
   - Huge community support
+
+***
+
+## [Highcharts](https://github.com/highcharts/highcharts)
+*found by* [Ege Başural](https://github.com/bounswe/bounswe2019group4/wiki/Ege-Başural)<br/>
+A SVG-based javascript charting library<br/>
+- Pros:<br/>
+  - Mobile-friendly
+  - An easy-to-use and powerful tool
+
+***
+
+## [React](https://github.com/facebook/react)
+*found by* [Ege Başural](https://github.com/bounswe/bounswe2019group4/wiki/Ege-Başural)<br/>
+A UI library created by facebook<br/>
+- Pros:<br/>
+  - Components: Let's you declare UI's in self-contained components which makes it extremely easy to use and understand.
+  - Virtual DOM: Compares the last declared render and updated render in a virtual interface and then applies it to real implementation which makes it efficient and easy on browser engines.
