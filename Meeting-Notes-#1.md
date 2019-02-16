@@ -4,14 +4,14 @@
 * **Time:** 17.00-18.00
 ###  Participants
 * Bahadır Hocamoğlu _(Communicator)_
-* [Taha Eyüp Korkmaz](https://github.com/bounswe/bounswe2019group4/wiki/Taha-Korkmaz)
-* [Gürkan Demir](https://github.com/bounswe/bounswe2019group4/wiki/Gürkan-Demir)
-* [Ege Başural](https://github.com/bounswe/bounswe2019group4/wiki/Ege-Başural)
-* [Elif Çalışkan](https://github.com/bounswe/bounswe2019group4/wiki/Elif-%C3%87al%C4%B1%C5%9Fkan)
-* Emre Demircioğlu
 * Baturalp Yörük
-* Muhammed Bera Kaya
+* Ege Başural
+* Elif Çalışkan
+* Emre Demircioğlu
+* Gürkan Demir
 * İbrahim Özgürcan Öztaş
+* Muhammed Bera Kaya
+* Taha Eyup Korkmaz
 ## 2. Agenda
 * **2.1** Meet and get to know the team members
 * **2.2** Find an available time slot for the next meetings
