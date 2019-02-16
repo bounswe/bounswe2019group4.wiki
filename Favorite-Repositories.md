@@ -30,3 +30,12 @@ ReactiveUI is a composable, cross-platform model-view-viewmodel framework for al
   - It has a very good classified branch structure and this leads to a good organized repository.<br/>
 - Cons:<br/>
   - Since it does not have a wiki page, README.md becomes the only general documentation file and a little detailed with the codes
+
+***
+
+## [VueJS](https://github.com/vuejs/vue)
+*found by* [Bahadır Hocamoğlu](https://github.com/bounswe/bounswe2019group4/wiki/Bahadır-Hocamoğlu)<br/>
+One of the most powerful UI frameworks.
+- Pros:<br/>
+  - As simple as a UI framework can be
+  - Huge community support
