@@ -67,3 +67,14 @@ A python framework that allows you create interesting and specialized web applic
   - Security: Django includes cyber attack prevention such as Cross-site request forgery and SQL injections.<br>
 - Cons:<br/>
   - Speed: Insufficient design combined with python, which is not the fastest language around, may lead slow websites.
+
+***
+
+## [Ionic](https://github.com/ionic-team/ionic)
+*found by* [İbrahim Özgürcan Öztaş](https://github.com/bounswe/bounswe2019group4/wiki/%C4%B0brahim-%C3%96zg%C3%BCrcan-%C3%96zta%C5%9F)<br>
+A mobile app development framework that may be used in all platforms for the best mobile applications.
+- Pros:<br/>
+  - Can develop both iOS and Android at once.
+- Cons:<br/>
+  - Debugging is sometimes challenging
+  - Build can break with no reason, it is preferred that creating branches for each feature is recommended.
