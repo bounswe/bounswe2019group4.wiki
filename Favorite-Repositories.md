@@ -92,3 +92,14 @@ Leon is an open-source personal assistant who can live on your server.
   - Last but not least: **open-source** is great.
 - Cons:<br/>
   - It does not have a Wiki page
+
+***
+
+## [NumPy](https://github.com/numpy/numpy)
+*found by* [İsmail Levent Baş](https://github.com/bounswe/bounswe2019group4/wiki/%C4%B0smail-Levent-Ba%C5%9F)<br/>
+NumPy is a general-purpose array-processing package in Python. It provides tools for multidimensional arrays.
+- Pros:<br/>
+  - It is the main data analysis library that can be used for dealing with data.
+  - It is easy to learn.
+  - It can be used to implement many machine learning and deep learning algorithms.
+  - It is followed and used by many people, hence its github account is very active.
