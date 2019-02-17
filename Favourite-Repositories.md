@@ -104,6 +104,8 @@ NumPy is a general-purpose array-processing package in Python. It provides tools
   - It can be used to implement many machine learning and deep learning algorithms.
   - It is followed and used by many people, hence its github account is very active.
 
+***
+
 ## [Leaflet](https://github.com/Leaflet/Leaflet)
 _found by_ [Muhammed Bera Kaya](https://github.com/bounswe/bounswe2019group4/wiki/Muhammed-Bera-Kaya)<br/>
 Leaflet is a JavaScript library for interactive maps.You can use it to customize (Like adding layers or pop-ups) web maps.
@@ -115,4 +117,15 @@ Leaflet is a JavaScript library for interactive maps.You can use it to customize
   * It is mobile friendly.
 * Cons:<br/>
   - Wiki page does not exist.
+***
+
+## [free-programming-books](https://github.com/EbookFoundation/free-programming-books)
+_found by_ [Taha Eyup Korkmaz](https://github.com/bounswe/bounswe2019group4/wiki/Taha-Korkmaz)<br/>
+free-programming-books is an online book repository that has tons of free programming related books for free. You can use it to gain access the whole catalog.
+- Pros:<br/>
+  - It's all licensed 
+  - It has many features including Free Online Courses, Interactive Programming Resources, Problem Sets and Competitive Programming, Podcast - Screencast, Programming Playgrounds with many languages.It's indeed very awesome
+- Cons:<br/>
+  - Since it's all free and licensed, catalog may lack some books depending on your needs. 
+
 ***
