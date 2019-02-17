@@ -111,5 +111,6 @@ Leaflet is a JavaScript library for interactive maps.You can use it to customize
 * Pros:<br/>
   * It has a wide range of features a developer needs.
   * It is mobile friendly.
-
+* Cons:<br/>
+  - Wiki page does not exist.
 ***
