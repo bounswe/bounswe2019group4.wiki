@@ -103,3 +103,13 @@ NumPy is a general-purpose array-processing package in Python. It provides tools
   - It is easy to learn.
   - It can be used to implement many machine learning and deep learning algorithms.
   - It is followed and used by many people, hence its github account is very active.
+
+## [Leaflet](https://github.com/Leaflet/Leaflet)
+_found by_ [Muhammed Bera Kaya](https://github.com/bounswe/bounswe2019group4/wiki/Muhammed-Bera-Kaya)<br/>
+Leaflet is a JavaScript library for interactive maps.You can use it to customize (Like adding layers or pop-ups) web maps.You can work with Leaflet across popular desktop or mobile platforms.
+.<br/>
+* Pros:<br/>
+  * It has a wide range of features a developer needs.
+  * It is mobile friendly.
+
+***
