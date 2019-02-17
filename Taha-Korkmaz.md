@@ -8,8 +8,8 @@ Music Enthusiast on Jazz and Prog
 
 İt və pişik həvəskarı
 
-You can find more info on my
+You can find more info on my:
 
-[LinkedIn Page](https://www.linkedin.com/in/tahakorkmaz/)
+- [LinkedIn Page](https://www.linkedin.com/in/tahakorkmaz/)
 
-[GitHub Page](https://github.com/tahakorkmaz14)
+- [GitHub Page](https://github.com/tahakorkmaz14)
