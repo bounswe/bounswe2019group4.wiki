@@ -1,3 +1,5 @@
+# Personal
 Senior student studying Computer Engineering at Boğaziçi University. Mainly interested in machine learning and deep learning.
 
-Contact: ismail.bas@boun.edu.tr
+# Contact Information
+ismail.bas@boun.edu.tr
