@@ -5,7 +5,7 @@ OpenPose is the first project that detects human body with 135 keypoints in mult
 * Pros:<br/>
   * It has an understandable and well designed README.md file. Videos, images and graphics are used in order to demonstrate the project.
   * Customized tags serve the purpose and they are used frequently.
-  * Installation, reinstallation and uninstallation are explained throughly<br/>
+  * Installation, reinstallation and uninstallation are explained thoroughly<br/>
 * Cons:<br/> 
   * Wiki page doesn't exist. They only used README.md for documentation. This could be improved in order to gain insight into the project.
 
