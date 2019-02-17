@@ -97,7 +97,7 @@ Leon is an open-source personal assistant who can live on your server.
 
 ## [NumPy](https://github.com/numpy/numpy)
 *found by* [İsmail Levent Baş](https://github.com/bounswe/bounswe2019group4/wiki/%C4%B0smail-Levent-Ba%C5%9F)<br/>
-NumPy is a general-purpose array-processing package in Python. It provides tools for multidimensional arrays.
+NumPy is a general-purpose array-processing package in Python. It provides tools for dealing with multidimensional arrays.
 - Pros:<br/>
   - It is the main data analysis library that can be used for dealing with data.
   - It is easy to learn.
