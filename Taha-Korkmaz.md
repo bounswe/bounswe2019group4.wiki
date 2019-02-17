@@ -4,9 +4,9 @@ Undergraduate Student of Bogazici University
 
 Music Enthusiast on Jazz and Prog 
 
-**日本語** 
-
 İt və pişik həvəskarı
+
+**Türkçe English 日本語** 
 
 You can find more info on my:
 
