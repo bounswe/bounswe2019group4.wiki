@@ -1,4 +1,4 @@
-# Favorite Repositories
+# Favourite Repositories
 ## [OpenPose](https://github.com/CMU-Perceptual-Computing-Lab/openpose)
 _found by_ [Elif Çalışkan](https://github.com/bounswe/bounswe2019group4/wiki/Elif-%C3%87al%C4%B1%C5%9Fkan)<br/>
 OpenPose is the first project that detects human body with 135 keypoints in multi-person systems. It also has a Unity plugin.
