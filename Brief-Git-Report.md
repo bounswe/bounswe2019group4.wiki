@@ -123,4 +123,4 @@ git checkout your_branch_name
 git -d your_branch_name
 ```
 
-For more information, check out the [official website](https://git-scm.com/) or [Github](https://github.com/git/git).
+For more information, check out the [official website](https://git-scm.com/), [Github](https://github.com/git/git), watch [this video](https://youtu.be/1ffBJ4sVUb4).
