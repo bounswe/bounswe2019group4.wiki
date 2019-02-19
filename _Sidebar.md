@@ -15,6 +15,8 @@
 
 ### :white_square_button: Projects
 * [Project Description](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/project-description-Spring20182019_TradersPlatform.pdf)
+### :telephone_receiver: Communication Plan
+* [Communication Plan](https://github.com/bounswe/bounswe2019group4/wiki/Communication-Plan)
 ### :calendar: Meetings
 * [Meeting Notes #1](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%231)
 ### :scroll: Assignments
