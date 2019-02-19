@@ -50,7 +50,7 @@ git init your_repository_name
 ```
 ### Cloning a repository:
 ```
-git clone ssh://git@github.com/[your_username]/[repository_name].git
+git clone ssh://git@github.com/[your_username]/[your_repository_name].git
 ```
 ## Snapshooting
 
