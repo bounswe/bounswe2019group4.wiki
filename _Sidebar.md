@@ -24,3 +24,4 @@
 * [Assignment 2](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/assignment2-Requirements_Elicitation.pdf)
 ### :black_nib: Homeworks
 * [Favourite Repositories](https://github.com/bounswe/bounswe2019group4/wiki/Favourite-Repositories)
+* [Brief Git Report](https://github.com/bounswe/bounswe2019group4/wiki/Brief-Git-Report)
