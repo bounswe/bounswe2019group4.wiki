@@ -8,6 +8,8 @@ Group plans to communicate through Face-to-face meetings at Campus area on **Tue
 
 ### Team Members
 
+![](https://user-images.githubusercontent.com/38817347/53041478-29f1e180-3495-11e9-8def-ce686ad680ee.jpg)
+
 * [Bahadır Hocamoğlu](https://github.com/bounswe/bounswe2019group4/wiki/Bahad%C4%B1r-Hocamo%C4%9Flu) _(Communicator)_
 * [Baturalp Yörük](https://github.com/bounswe/bounswe2019group4/wiki/Baturalp-Yörük)
 * [Elif Çalışkan](https://github.com/bounswe/bounswe2019group4/wiki/Elif-%C3%87al%C4%B1%C5%9Fkan)
@@ -18,7 +20,6 @@ Group plans to communicate through Face-to-face meetings at Campus area on **Tue
 * [İsmail Levent Baş](https://github.com/bounswe/bounswe2019group4/wiki/%C4%B0smail-Levent-Ba%C5%9F)
 * [Muhammed Bera Kaya](https://github.com/bounswe/bounswe2019group4/wiki/Muhammed-Bera-Kaya)
 * [Taha Eyup Korkmaz](https://github.com/bounswe/bounswe2019group4/wiki/Taha-Korkmaz)
-
 
 ### Meetings
 1. [Meeting Notes #1](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%231)
