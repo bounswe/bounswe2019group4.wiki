@@ -26,59 +26,99 @@ other branches in the meantime).
 ```
 The commands below are organized to utilize git on your computer.
 
-### How to:
-- install git:
+# How to:
+## Installing:
 ```
 sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get install git
 ```
-- version check:
+### Version check:
 ```
 git --version
 ```
-- globally initialize a user:
+### Globally initialize a user:
 ```
 git --global global.user.name "your_name"
 git --global global.user.email "your_email"
 ```
-- initialize an empty repo:
+## Getting-Creating Projects:
+
+### Initialize an empty repo:
 ```
 git init your_repository_name
 ```
-- add a file by giving filepath:
+### Cloning a repository:
 ```
-git add /your/file/path/1 /your/file/path/2/etc
+git clone ssh://git@github.com/[your_username]/[repository_name].git
 ```
-- repo status:
+## Snapshooting
+
+### Checking status of the repository:
 ```
 git status
 ```
-- commit your changes to the repository:
+### Add a file by giving filepath:
 ```
-git commit
+git add /your/file/path/1 /your/file/path/2/etc
 ```
-- to reach a certain commit:
+### Adding all files:
 ```
-git checkout commit_id
+git add -A
 ```
-- loading repository to the system:
+### Commit your changes to the repository:
+```
+git commit -m "[commit_your_message]"
+```
+### Remove a file:
+```
+git rm -r "[file_or_folder_name]"
+```
+## Share, Update:
+
+### Loading repository to the system:
 ```
 git remote add origin your_github_repository_link_here
 ```
-- pushing files to the online repository. "-u origin master" is needed for the first time.  
+### Pushing branch to the remembered repository: 
 ```
-git push -u origin master
+git push origin [your_branch_name]
 ```
-- branching:
+### Pushing changes to the desired repository:
+```
+git push -u origin [your_branch_name]
+```
+### Pushing changes to the remembered repository:
+```
+git push
+```
+### Updating local repo to the newest commit:
+```
+git pull
+```
+### Pulling changes from remote repository:
+```
+git pull origin [your_branch_name]
+```
+### Adding a remote repository:
+```
+git remote add origin ssh://git@github.com/[your_username]/[your_repository_name].git
+```
+## Branch, Merge:
+
+### Reach a certain commit:
+```
+git checkout commit_id
+```
+### Branching:
 ```
 git branch your_branch_name
 ```
-- checking branch
+### Checking branch
 ```
 git checkout your_branch_name
 ```
-- deleting a branch:
+### Deleting a branch:
 ```
 git -d your_branch_name
 ```
