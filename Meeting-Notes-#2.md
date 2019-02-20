@@ -29,8 +29,8 @@
 ## 4. Actions
 | **Act.No** |  **Person**   |     **Action**      |   **Deadline**  |
 | :---:    | :---:        | :---:              | :---:          |
-|   1    | Elif Çalışkan | Document meeting notes | 20.02.19<br/> Wednesday @23.59 |
-| 2 | Elif Çalışkan | Prepare the questions draft | 20.02.19<br/> Wednesday @12.00|
+|   1    | Elif Çalışkan | Document meeting notes | 20.02.19<br/> Wednesday@23.59 |
+| 2 | Elif Çalışkan | Prepare the questions draft | 20.02.19<br/> Wednesday@12.00|
 | 3 | Gürkan Demir | Clear list of questions | 22.02.19<br/> Friday @09.00 |
 | 4 | Ege Başural | Create and edit requirements page | 23.02.19<br/> Saturday @23.59 |
 | 5 | İbrahim Özgürcan Öztaş | Customer appointment | 21.02.19<br/> Thursday @23.59 |
