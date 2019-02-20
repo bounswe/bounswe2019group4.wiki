@@ -1,4 +1,4 @@
-##About
+## About
 
 Undergraduate Student of Bogazici University
 
@@ -8,11 +8,11 @@ Music Enthusiast on Jazz and Prog
 
 İt və pişik həvəskarı
 
-##Languages
+## Languages
 
 **Türkçe English 日本語** 
 
-##Communication
+## Communication
 
 - [LinkedIn Page](https://www.linkedin.com/in/tahakorkmaz/)
 
