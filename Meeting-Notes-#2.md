@@ -32,7 +32,7 @@
 |   1    | Elif Çalışkan | Document meeting notes | 20.02.19<br/>  @23.59 |
 | 2 | Elif Çalışkan | Prepare the questions draft | 20.02.19<br/> @12.00|
 | 3 | Gürkan Demir | Clear list of questions | 22.02.19<br/> @09.00 |
-| 4 | Ege Başural | Create requirements page | 23.02.19<br/> @23.59 |
+| 4 | Ege Başural | Create and edit requirements page | 23.02.19<br/> @23.59 |
 | 5 | İbrahim Özgürcan Öztaş | Customer appointment | 21.02.19<br/> @23.59 |
 | 6 | Bahadır Hocamoğlu | Communicate with customer | 22.02.19<br/> @23.59 |
 | 7 | Muhammed Bera Kaya,<br/> Emre Demircioğlu | Update README.md as discussed | 22.02.19<br/> @23.59 |
