@@ -32,14 +32,14 @@
 ## 4. Actions
 | **Act.No** |  **Person**   |     **Action**      |   **Deadline**  |
 | :---:    | :---:        | :---:              | :---:          |
-|   1    | Bahadır Hocamoğlu | Create a Slack workspace | 15.02.19<br/>  @23.59 |
-| 2 | Taha Eyüp Korkmaz,<br/> Özgürcan Öztaş<br/> Baturalp Yörük | Create and edit team's Wiki page | 16.02.19<br/> @23.59 |
-| 3 | Taha Eyüp Korkmaz,<br/> Özgürcan Öztaş<br/> Baturalp Yörük | Create Communication Plan page | 16.02.19<br/> @23.59 |
-| 4 | Ege Başural | Decide names and colors of tags | 16.02.19<br/> @23.59 |
-| 5 | Muhammed Bera Kaya<br/> Emre Demircioğlu | Modify README.md | 16.02.19<br/> @23.59 |
-| 6 | Everyone | Create your own Wiki pages | 16.02.19<br/> @23.59 |
-| 7 | Everyone | Favorite repositories and Git research | 16.02.19<br/> @23.59 |
-| 8 | Everyone | Create and edit personal effort documents | 16.02.19<br/> @23.59 |
+|   1    | Bahadır Hocamoğlu | Create a Slack workspace | 15.02.19<br/> Friday @23.59 |
+| 2 | Taha Eyüp Korkmaz,<br/> Özgürcan Öztaş<br/> Baturalp Yörük | Create and edit team's Wiki page | 16.02.19<br/> Saturday @23.59 |
+| 3 | Taha Eyüp Korkmaz,<br/> Özgürcan Öztaş<br/> Baturalp Yörük | Create Communication Plan page | 16.02.19<br/> Saturday @23.59 |
+| 4 | Ege Başural | Decide names and colors of tags | 16.02.19<br/> Saturday @23.59 |
+| 5 | Muhammed Bera Kaya<br/> Emre Demircioğlu | Modify README.md | 16.02.19<br/> Saturday @23.59 |
+| 6 | Everyone | Create your own Wiki pages | 16.02.19<br/> Saturday @23.59 |
+| 7 | Everyone | Favorite repositories and Git research | 16.02.19<br/> Saturday @23.59 |
+| 8 | Everyone | Create and edit personal effort documents | 16.02.19<br/> Saturday @23.59 |
 
  
 
