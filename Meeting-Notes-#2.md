@@ -1,0 +1,38 @@
+## 1. Meeting Details
+* **Location:** Boğaziçi University, Computer Engineering Department, A2
+* **Date:** 19.02.19
+* **Time:** 17.30-19.00
+###  Participants
+* Bahadır Hocamoğlu _(Communicator)_
+* Baturalp Yörük
+* Ege Başural
+* Elif Çalışkan
+* Emre Demircioğlu
+* Gürkan Demir
+* İbrahim Özgürcan Öztaş
+* Muhammed Bera Kaya
+* Taha Eyup Korkmaz
+## 2. Agenda
+* **2.1** Add tags to old issues as stated in class
+* **2.2** Read and understand the project
+* **2.3** Enumerate questions to ask about the project
+* **2.4** Create a simple requirements document
+* **2.5** Retrospective analysis
+## 3. Discussions
+* **3.1** Added tags to old issues.
+* **3.2** Assignment 2 has been added to wiki-assets and linked to team's wiki page.
+* **3.3** Group photo has been taken and attached to homepage.
+* **3.4** README.md will be edited and group photo will be added.
+* **3.5** Project file has been analyzed sentence by sentence.
+* **3.6** Agreed upon the requirements roughly.
+* **3.7** Wrote down some questions as we encountered vague phrases in the project description.
+## 4. Actions
+| **Act.No** |  **Person**   |     **Action**      |   **Deadline**  |
+| :---:    | :---:        | :---:              | :---:          |
+|   1    | Elif Çalışkan | Document meeting notes | 20.02.19<br/>  @23.59 |
+| 2 | Elif Çalışkan | Prepare the questions draft | 20.02.19<br/> @12.00|
+| 3 | Gürkan Demir | Clear list of questions | 22.02.19<br/> @09.00 |
+| 4 | Ege Başural | Create requirements page | 23.02.19<br/> @23.59 |
+| 5 | İbrahim Özgürcan Öztaş | Customer appointment | 21.02.19<br/> @23.59 |
+| 6 | Bahadır Hocamoğlu | Communicate with customer | 22.02.19<br/> @23.59 |
+| 7 | Muhammed Bera Kaya,<br/> Emre Demircioğlu | Update README.md | 22.02.19<br/> @23.59 |
