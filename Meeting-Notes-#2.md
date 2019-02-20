@@ -20,12 +20,13 @@
 * **2.5** Retrospective analysis
 ## 3. Discussions
 * **3.1** Added tags to old issues.
-* **3.2** Assignment 2 has been added to wiki-assets and linked to team's wiki page.
-* **3.3** Group photo has been taken and attached to homepage.
-* **3.4** README.md will be edited and group photo will be added.
-* **3.5** Project file has been analyzed sentence by sentence.
-* **3.6** Agreed upon the requirements roughly.
-* **3.7** Wrote down some questions as we encountered vague phrases in the project description.
+* **3.2** Added Assignment 2 to wiki-assets and linked it to team's wiki page.
+* **3.3** Took a group photo and attached it to homepage.
+* **3.4** Analyzed the project file sentence by sentence.
+* **3.5** Agreed upon the requirements roughly.
+* **3.6** Wrote down some questions as we encountered vague phrases in the project description.
+* **3.7** Discussed the links and opening new tab attribute.
+* **3.8** Talked about the README.md design and profile photos.
 ## 4. Actions
 | **Act.No** |  **Person**   |     **Action**      |   **Deadline**  |
 | :---:    | :---:        | :---:              | :---:          |
