@@ -123,4 +123,8 @@ git checkout your_branch_name
 git -d your_branch_name
 ```
 
+## Git system diagram
+
+![](https://user-images.githubusercontent.com/38817347/53077971-47aa5f80-3504-11e9-963b-51bfc96dbe2e.png)
+
 For more information, check out the [official website](https://git-scm.com/), [Github](https://github.com/git/git), watch [this video](https://youtu.be/1ffBJ4sVUb4).
