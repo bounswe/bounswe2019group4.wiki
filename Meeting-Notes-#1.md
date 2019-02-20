@@ -19,7 +19,7 @@
 * **2.4** Go over Assignment1 and discuss ways to customize issues
 * **2.5** Assign teammates to write meeting notes and prepare agenda
 * **2.6** Look over some repositories of the groups from previous years to gain an insight
-## 3. Discussion
+## 3. Discussions
 * **3.1** It is decided that the team meetings will be on Tuesdays at 17.00 (Thursday at 17.00 is an alternative date).
 * **3.2** For communication, Slack is more suitable for our purpose since it has GitHub integration.
 * **3.3** Tags for representing priority will be added. Additional tags might be created for future needs.
