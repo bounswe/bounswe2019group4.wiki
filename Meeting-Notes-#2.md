@@ -33,7 +33,8 @@
 |   1    | Elif Çalışkan | Document meeting notes | 20.02.19<br/> Wednesday@23.59 |
 | 2 | Elif Çalışkan | Prepare the questions draft | 20.02.19<br/> Wednesday@12.00|
 | 3 | Gürkan Demir | Clear list of questions | 22.02.19<br/> Friday @09.00 |
-| 4 | Ege Başural | Create and edit requirements page | 23.02.19<br/> Saturday @23.59 |
-| 5 | İbrahim Özgürcan Öztaş | Schedule customer appointment | 21.02.19<br/> Thursday @23.59 |
-| 6 | Bahadır Hocamoğlu | Communicate with customer | 23.02.19<br/> Saturday @23.59 |
-| 7 | Muhammed Bera Kaya,<br/> Emre Demircioğlu | Update README.md as discussed | 23.02.19<br/> Saturday @23.59 |
+| 4 | Gürkan Demir | Create questions page and add questions about project into it | 24.02.2019<br/> Sunday @23.59 |
+| 5 | Ege Başural | Create and edit requirements page | 23.02.19<br/> Saturday @23.59 |
+| 6 | İbrahim Özgürcan Öztaş | Schedule customer appointment | 21.02.19<br/> Thursday @23.59 |
+| 7 | Bahadır Hocamoğlu | Communicate with customer | 23.02.19<br/> Saturday @23.59 |
+| 8 | Muhammed Bera Kaya,<br/> Emre Demircioğlu | Update README.md as discussed | 23.02.19<br/> Saturday @23.59 |
