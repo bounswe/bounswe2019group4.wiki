@@ -15,7 +15,7 @@
 
 ### :white_square_button: Projects
 * [Project Description](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/project-description-Spring20182019_TradersPlatform.pdf)
-* [Questions about Project](https://github.com/bounswe/bounswe2019group4/wiki/Questions-about-Project)
+* [Questions and Answers about Project](https://github.com/bounswe/bounswe2019group4/wiki/Questions-and-Answers-about-Project)
 * [Requirements Analysis](https://github.com/bounswe/bounswe2019group4/wiki/Requirements-Analysis)
 ### :telephone_receiver: Communication Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2019group4/wiki/Communication-Plan)
