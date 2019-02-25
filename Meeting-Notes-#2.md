@@ -24,7 +24,7 @@
 * **3.3** Took a group photo and attached it to homepage.
 * **3.4** Analyzed the project file sentence by sentence.
 * **3.5** Agreed upon the requirements roughly.
-* **3.6** Wrote down some questions as we encountered vague phrases in the project description.
+* **3.6** Wrote down some questions as we encountered vague phrases in the project description. For further information, check [this page]( https://github.com/bounswe/bounswe2019group4/wiki/Questions-about-Project).
 * **3.7** Discussed the links and opening new tab attribute.
 * **3.8** Talked about the README.md design and profile photos.
 ## 4. Actions
