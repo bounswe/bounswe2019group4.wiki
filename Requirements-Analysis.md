@@ -23,6 +23,7 @@
 * **1.2.1.3** Trading user shall additionally provide IBAN and TC identification number
 * **1.2.1.3** User shall provide location with Google Maps
 * **1.2.1.4** User shall validate account via e-mail
+
 **1.2.2 Login**
 * **1.2.2.1** User shall login via email and password provided upon registration
 ### **1.3 User**
