@@ -6,7 +6,7 @@
 ` `
 4.	What do you mean with semantic search? User portfolios are given as an example for search, but what will we compare in this context?<br/>
 `Design choice`
-5.	What do you mean with similar portfolios? Currency, or amount? >br/>
+5.	What do you mean with similar portfolios? Currency, or amount? <br/>
 ` `
 6.	Is equipment a real life medium, or just created for the sake of this project? Give brief examples, please.<br/>
 ` `
@@ -44,7 +44,7 @@
 ` `
 23.	What’s the format of prediction success rate? Should it be in a time interval or the percentage whoever is the closest via his/her prediction to the actual rate of medium on that day?<br/>
 ` `
-24.     Are users allowed to see their transaction results?<br/>
+24.	Are users allowed to see their transaction results? <br/>
 ` `
-25.     Is there any option that allows users to clear their transaction history?<br/>
+25.	Is there any option that allows users to clear their transaction history? <br/>
 ` `
