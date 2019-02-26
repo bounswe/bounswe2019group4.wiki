@@ -14,7 +14,7 @@
 
 * Wants to gain more money
 
-* Tries to mimic the successful prediction/rated users
+* Tries to mimic the successful users who has high prediction rate
 
 ### Story
 
