@@ -23,7 +23,7 @@ As a new business graduate, Irem wants to put her economy knowledge and father's
 As a client she can search and follow other users who had been on point with their predictions.
 
 
-## 2.Valentin The Expert
+## 2.Valentin - The Expert
 ![](https://5.dbstatic.no/67224159.jpg?imageId=67224159&x=0&y=10.240963855422&cropw=100&croph=39.424364123159&width=640&height=385)
 ### Demographics
 
@@ -52,7 +52,7 @@ Valentin has just been forced to resign and he wants to live freely. She doesn't
 
 As a client she can manage her funds, follow the economic events and make investments. 
 
-## 3.Halil the Military Service Postponer
+## 3.Halil - The Military Service Postponer
 
 ### Demographics
 ![](https://cdn-images-1.medium.com/max/1200/1*Y0UYuGcFGSCfs5Eexafq6A.png)
