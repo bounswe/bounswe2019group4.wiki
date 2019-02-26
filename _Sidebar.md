@@ -28,4 +28,4 @@
 * [Assignment 3](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/Assignment3.pdf)
 ### :black_nib: Homeworks
 * [Favourite Repositories](https://github.com/bounswe/bounswe2019group4/wiki/Favourite-Repositories)
-* [Brief Git Guide](https://github.com/bounswe/bounswe2019group4/wiki/Brief-Git-Report)
+* [Brief Git Guide](https://github.com/bounswe/bounswe2019group4/wiki/Brief-Git-Guide)
