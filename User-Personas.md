@@ -2,19 +2,19 @@
 
 ### Demographics
 
--Bogazici University Management 2018 Graduate
+* Bogazici University Management 2018 Graduate
 
--23 Years old
+* 23 Years old
 
--Works at his father's company
+* Works at his father's company
 
--Registered to system as a Basic User
+* Registered to system as a Basic User
 
 ### Goals
 
--Wants to gain more money
+* Wants to gain more money
 
--Tries to mimic the successful prediction/rated users
+* Tries to mimic the successful prediction/rated users
 
 ### Story
 
@@ -27,23 +27,23 @@ As a client she can search and follow other users who had been on point with the
 
 ### Demographics
 
--Unemployed *forced to leave her job because of becoming a transgender
+* Unemployed *forced to leave her job because of becoming a transgender
 
--Used to be a teacher
+* Used to be a teacher
 
--34 years old
+* 34 years old
 
--Registered as a Trader
+* Registered as a Trader
 
--Has 10 years of trading experience
+* Has 10 years of trading experience
 
--Loves the Life
+* Loves the Life
 
 ### Goals
 
--Wants to be able to live freely as a trader our client
+* Wants to be able to live freely as a trader our client
 
--Wants to follow the events and make trades accordingly
+* Wants to follow the events and make trades accordingly
 
 
 ### Story
@@ -56,21 +56,21 @@ As a client she can manage her funds, follow the economic events and make invest
 
 ### Demographics
 
--Bogazici University Computer Engineering Student
+* Bogazici University Computer Engineering Student
 
--26 years old
+* 26 years old
 
--Works as a backend developer
+* Works as a backend developer
 
--Loves Java and Node.js
+* Loves Java and Node.js
 
 -Registered to system as a Basic user
 
 ### Goals
 
--Wants to track if he's gaining money from buying coins
+* Wants to track if he's gaining money from buying coins
 
--Wants to gain enough money for military service pardon money
+* Wants to gain enough money for military service pardon money
 
 ### Story
 Halil didn't graduate because he liked the money he earned as a pseudo full time programmer and didn't wanted to go to military service.
