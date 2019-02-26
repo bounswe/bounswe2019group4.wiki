@@ -50,7 +50,7 @@ As a client she can search and follow other users who had been on point with the
 
 Suleyman has just been forced to resign and he wants to live freely. She doesn't want to be forced to work a sex worker and wants to use her life savings at trading. 
 
-As a client she can manage her funds, follow the economic events and make investments 
+As a client she can manage her funds, follow the economic events and make investments. 
 
 ## 3.Halil the Military Service Postponer
 
