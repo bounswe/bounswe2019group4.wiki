@@ -64,7 +64,7 @@ As a client she can manage her funds, follow the economic events and make invest
 
 * Loves Java and Node.js
 
--Registered to system as a Basic user
+* Registered to system as a Basic user
 
 ### Goals
 
