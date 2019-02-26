@@ -13,7 +13,7 @@
 * [Muhammed Bera Kaya](https://github.com/bounswe/bounswe2019group4/wiki/Muhammed-Bera-Kaya)
 * [Taha Eyup Korkmaz](https://github.com/bounswe/bounswe2019group4/wiki/Taha-Korkmaz)
 
-### :white_square_button: Projects
+### :computer: Projects
 * [Project Description](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/project-description-Spring20182019_TradersPlatform.pdf)
 * [Questions and Answers about Project](https://github.com/bounswe/bounswe2019group4/wiki/Questions-and-Answers-about-Project)
 * [Requirements Analysis](https://github.com/bounswe/bounswe2019group4/wiki/Requirements-Analysis)
