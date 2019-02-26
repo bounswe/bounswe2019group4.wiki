@@ -22,6 +22,6 @@ Group plans to communicate through Face-to-face meetings at Campus area on **Tue
 * [İsmail Levent Baş](https://github.com/bounswe/bounswe2019group4/wiki/%C4%B0smail-Levent-Ba%C5%9F)
 
 ### Meetings
-1. [Meeting Notes #1](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%231)
-2. [Meeting Notes #2](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%232)
-3. [Meeting Notes #3](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%233)
+* [Meeting Notes #1](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%231)
+* [Meeting Notes #2](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%232)
+* [Meeting Notes #3](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%233)
