@@ -19,9 +19,9 @@ Back Row from left to right:
 
 * [Baturalp Yörük](https://github.com/bounswe/bounswe2019group4/wiki/Baturalp-Yörük)
 * [Muhammed Bera Kaya](https://github.com/bounswe/bounswe2019group4/wiki/Muhammed-Bera-Kaya)
-* [Ege Başural](https://github.com/bounswe/bounswe2019group4/wiki/Ege-Başural)
 * [Gürkan Demir](https://github.com/bounswe/bounswe2019group4/wiki/Gürkan-Demir)
 * [İbrahim Özgürcan Öztaş](https://github.com/bounswe/bounswe2019group4/wiki/%C4%B0brahim-%C3%96zg%C3%BCrcan-%C3%96zta%C5%9F)
+* [Ege Başural](https://github.com/bounswe/bounswe2019group4/wiki/Ege-Başural)
 * [Emre Demircioğlu](https://github.com/bounswe/bounswe2019group4/wiki/Emre-Demircio%C4%9Flu)
 * [İsmail Levent Baş](https://github.com/bounswe/bounswe2019group4/wiki/%C4%B0smail-Levent-Ba%C5%9F) _(Was absent at the photoshoot)_
 
