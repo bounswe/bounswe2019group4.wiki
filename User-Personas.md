@@ -33,7 +33,7 @@ As a client she can search and follow other users who had been on point with the
 
 * 34 years old
 
-* Registered as a Trader
+* Registered to system as a Trader User
 
 * Has 10 years of trading experience
 
