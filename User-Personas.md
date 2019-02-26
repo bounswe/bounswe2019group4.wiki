@@ -27,7 +27,7 @@ As a client she can search and follow other users who had been on point with the
 ![](https://5.dbstatic.no/67224159.jpg?imageId=67224159&x=0&y=10.240963855422&cropw=100&croph=39.424364123159&width=640&height=385)
 ### Demographics
 
-* Unemployed *forced to leave her job because of becoming a transgender
+* Unemployed, she was forced to leave her job because she became a transgender
 
 * Used to be a teacher
 
