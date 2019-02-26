@@ -21,7 +21,7 @@
 * **3.1** Revised the feedback, fixed some minor problems and opened issues for time-consuming ones.
   * **3.1.1** README.md should be updated by adding individual photos of team members.
   * **3.1.2** The communication plan should be enlarged.
-  * **3.1.3** The names of team mebers should be written under/on the photo.
+  * **3.1.3** The names of team members should be written under/on the photo.
   * **3.1.4** Glossary should be elaborated.
   * **3.1.5** Functional requirements should be divided as user and system requirements.
   * **3.1.6** Non-functional requirements should be enlarged.
