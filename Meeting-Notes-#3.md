@@ -12,7 +12,7 @@
 * İbrahim Özgürcan Öztaş
 * Taha Eyüp Korkmaz
 ## 2. Agenda
-* **2.1** Review Requirements page and 
+* **2.1** Review Requirements page and clarify ambiguous points.
 * **2.2** Read the customer feedback and correct the wiki page and requirements accordingly.
 * **2.3** Review what has been learned in PS hours and go over the project description.
 * **2.4** Prepare three draft scenarios for specific actions.
