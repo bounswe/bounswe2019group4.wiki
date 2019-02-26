@@ -26,7 +26,7 @@
   * **3.1.5** Functional requirements should be divided as user and system requirements.
   * **3.1.6** Non-functional requirements should be enlarged.
 * **3.2** Went through the arranged customer meeting and its documentation, we had answers to all of our previous questions.
-  * **3.2.1** İbrahim Özgürcan Öztaş and Taha Eyup Korkmaz had scheduled another meeting and Gürkan Demir had documented the answers before the meeting.
+  * **3.2.1** İbrahim Özgürcan Öztaş and Taha Eyüp Korkmaz had scheduled another meeting and Gürkan Demir had documented the answers before the meeting.
 * **3.3** Looked over the mockups from previous year and took notes about how we should progress in mockup preparation process.
 * **3.3** Created three different personas.
 * **3.4** For each persona, we assigned specific actions that differ in every scenario to show various aspects of our project. 
