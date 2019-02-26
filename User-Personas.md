@@ -68,7 +68,7 @@ As a client she can manage her funds, follow the economic events and make invest
 
 ### Goals
 
-* Wants to track if he's gaining money from buying coins
+* Wants to track if he's gaining money from buying crypto currencies 
 
 * Wants to gain enough money for military service pardon money
 
