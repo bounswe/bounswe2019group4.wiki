@@ -1,5 +1,5 @@
 ## 1.Irem - The Ambitious Management Graduate
-
+![](http://www.cimtcollege.com/cimt/images/pg-diploma-business-management-1.jpg)
 ### Demographics
 
 * Bogazici University Management 2018 Graduate
