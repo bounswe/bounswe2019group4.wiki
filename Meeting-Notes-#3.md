@@ -44,7 +44,8 @@
 |   7    | Taha Eyüp Korkmaz | Create personas related to scenarios | 02.03.19<br/> Saturday @23.59 |
 |   8    | Elif Çalışkan | Create Android mockup | 03.03.19<br/> Sunday @23.59 |
 |   9   | Gürkan Demir | Create Web mockup | 03.03.19<br/> Sunday @23.59 |
-|   10   | Everyone | Update GitHub profile picture | 02.03.19<br/> Saturday @23.59 |
+|   10   | İbrahim Özgürcan Öztaş | Come up with specific personal information and economic events for scenarios | 01.03.19<br/> Friday @23.59 |
+|   11   | Everyone | Update GitHub profile picture | 02.03.19<br/> Saturday @23.59 |
 
 
 
