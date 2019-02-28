@@ -6,7 +6,7 @@
 
 * 23 Years old
 
-* Works at his father's company
+* Works at P&G company
 
 * Registered to system as a Basic User
 
@@ -46,7 +46,7 @@ As a client she can search and follow other users who had been on point with the
 
 ### Story
 
-Valentin has just been forced to resign and she wants to live freely. She doesn't want to be forced to work a sex worker and wants to use her life savings at trading. 
+Valentin has just been forced to resign. She doesn't want to be forced to work a sex worker and wants to use her life savings at trading. 
 
 As a client she can manage her funds, follow the economic events and make investments. 
 
