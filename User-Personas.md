@@ -18,7 +18,7 @@
 
 ### Story
 
-As a new business graduate, Irem wants to put her economy knowledge and father's money to use. She's not really experienced at investing. 
+As a new business graduate, Irem wants to put her economy knowledge and her money to use. She's not really experienced at investing. 
 
 As a client she can search and follow other users who had been on point with their predictions.
 
