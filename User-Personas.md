@@ -73,4 +73,4 @@ As a client she can manage her funds, follow the economic events and make invest
 ### Story
 Halil didn't graduate because he liked the money he earned as a pseudo full time programmer and didn't want to go to military service.
 
-As a client he can manually add his own investments, check his profit&loss and make comments on trading equipments.
+As a client he can manually add his own investments, check his profit&loss and make comments on trading equipment.
