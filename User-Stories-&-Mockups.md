@@ -37,7 +37,8 @@
 * Trading user decides to invest after reading the event and goes to her own profile.
 
 ![new mockup 1 copy 4](https://user-images.githubusercontent.com/42263185/53665966-ead64400-3c7d-11e9-8ff0-152516664d94.png)
-![new mockup 1 copy 6](https://user-images.githubusercontent.com/42263185/53665993-fc1f5080-3c7d-11e9-9cc0-119403988573.png)
+![new mockup 1 copy 6](https://user-images.githubusercontent.com/42263185/53668818-05acb680-3c86-11e9-8130-ae1d27794d8f.png)
+
 
 
 * Trading user decides to buy a currency which is going to increase in her opinion.
