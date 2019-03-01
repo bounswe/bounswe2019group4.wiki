@@ -1,5 +1,5 @@
 # User Story 1
-> As a basic user, I can search and follow other users who are on point with their predictions, so that I can put my money to use by looking their predictions.
+> As a basic user, I can search and follow other users who are on point with their predictions, so that I save much money by looking their portfolios.
 ## Flow
 * Basic user enters to the website and enters her credientials to login.
 
@@ -17,7 +17,7 @@
 
 ![bef-follow](https://user-images.githubusercontent.com/36932896/53638447-58ab4d00-3c37-11e9-8b43-bf7ea1df93a3.PNG)
 
-* Basic user follows that user and see the predictions.
+* Basic user now started to follow that user.
 
 ![after-follow](https://user-images.githubusercontent.com/36932896/53638454-6234b500-3c37-11e9-972f-cec6ef323892.PNG)
 
