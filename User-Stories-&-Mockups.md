@@ -46,7 +46,7 @@
 
 
 # User Story 3
-> As a basic user, I can manually add my own investments and check my profit and loss.
+> As a basic user, I can manually add my own investments, check my profit/loss and make comments on trading equipment.
 ## Flow
 * Basic user enters to the website and greeted with home page.
 
