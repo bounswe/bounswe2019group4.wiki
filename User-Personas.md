@@ -39,7 +39,7 @@ As a client she can search and follow other users who had been on point with the
 
 ### Goals
 
-* Wants to be able to live as a trader 
+* Wants make invesments as a trader 
 
 * Wants to follow the events and make trades accordingly
 
