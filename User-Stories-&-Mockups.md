@@ -3,23 +3,23 @@
 ## Flow
 * Basic user enters to the website and enters her credientials to login.
 
-_< Insert login page here >_
+![login](https://user-images.githubusercontent.com/36932896/53638397-2d286280-3c37-11e9-8465-2e5a8425d13a.PNG)
 
 * Basic user is greeted by the home page.
 
-_< Insert home page here >_
+![home](https://user-images.githubusercontent.com/36932896/53638434-48936d80-3c37-11e9-9dd2-6a72eed1b709.PNG)
 
 * Basic user searches for the users with high prediction rates.
 
-_< Insert search page here >_
+![search](https://user-images.githubusercontent.com/36932896/53638442-50eba880-3c37-11e9-90ff-a2587a6d666c.PNG)
 
 * Basic user clicks on an user.
 
-_< Insert an user page with high prediction rate, before being followed >_
+![bef-follow](https://user-images.githubusercontent.com/36932896/53638447-58ab4d00-3c37-11e9-8b43-bf7ea1df93a3.PNG)
 
 * Basic user follows that user and see the predictions.
 
-_< Insert an user page with high prediction rate, after being followed >_
+![after-follow](https://user-images.githubusercontent.com/36932896/53638454-6234b500-3c37-11e9-972f-cec6ef323892.PNG)
 
 # User Story 2
 > As a trading user, I can manage my funds, follow the economic events and make investments.
