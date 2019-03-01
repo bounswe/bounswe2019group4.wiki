@@ -52,20 +52,28 @@
 ## Flow
 * Basic user enters to the website and greeted with home page.
 
-_< Insert home page here >_
+![new mockup 2 copy 2](https://user-images.githubusercontent.com/42263185/53671119-1e20cf00-3c8e-11e9-92fc-9614822faf92.png)
 
-* Basic user searches for a crypto currency.
+* Basic user searches for a cryptocurrency.
 
-_< Insert search page here >_
+![new mockup 2 copy 3](https://user-images.githubusercontent.com/42263185/53671142-309b0880-3c8e-11e9-939a-144bc1c49392.png)
 
-* Basic user clicks on the currency that he has bought and sees that it was decreased a lot.
+* Basic user clicks on the currency that he has bought and sees that it was decreased a lot, also makes a prediction.
 
-_< Insert a currency page here (maybe with some graphics and statistics) >_
+![new mockup 2 copy 4](https://user-images.githubusercontent.com/42263185/53671159-3db7f780-3c8e-11e9-950c-42152463836a.png)
 
 * Basic user decides to go to the page that he will manually add how much he has bought.
 
-_< Insert a page that contains manually calculating profit and loss here >_
-
+![new mockup 2 copy 5](https://user-images.githubusercontent.com/42263185/53671220-82439300-3c8e-11e9-8f8b-08e7a9fe0207.png)
+![new mockup 1 copy 8](https://user-images.githubusercontent.com/42263185/53671233-912a4580-3c8e-11e9-8e3b-acc79b6c6001.png)
+![new mockup 1 copy 9](https://user-images.githubusercontent.com/42263185/53671260-ab642380-3c8e-11e9-98ca-4c046e3bb731.png)
+![new mockup 1 copy 10](https://user-images.githubusercontent.com/42263185/53671277-ba4ad600-3c8e-11e9-8669-9daf1e0ad884.png)
 * Basic user can now observe how much he has lost.
 
-_< Insert result page here >_
+![new mockup 1 copy 11](https://user-images.githubusercontent.com/42263185/53671289-c5056b00-3c8e-11e9-80a2-96179c260d0a.png)
+* Basic user decides to make a comment on that cryptocurrency.
+
+![new mockup 2 copy 6](https://user-images.githubusercontent.com/42263185/53671390-32190080-3c8f-11e9-900a-a24778f553f3.png)
+![new mockup 2 copy 7](https://user-images.githubusercontent.com/42263185/53671408-3a713b80-3c8f-11e9-8b84-6cd057fe1ff0.png)
+![new mockup 2 copy 8](https://user-images.githubusercontent.com/42263185/53671418-42c97680-3c8f-11e9-9cb5-430661076643.png)
+![new mockup 2 copy 9](https://user-images.githubusercontent.com/42263185/53671425-4b21b180-3c8f-11e9-860d-231c04852e88.png)
