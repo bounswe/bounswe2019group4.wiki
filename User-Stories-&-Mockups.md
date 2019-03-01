@@ -36,15 +36,13 @@
 
 * Trading user decides to invest after reading the event and goes to her own profile.
 
-![new mockup 1 copy 4](https://user-images.githubusercontent.com/42263185/53665966-ead64400-3c7d-11e9-8ff0-152516664d94.png)
-![new mockup 1 copy 6](https://user-images.githubusercontent.com/42263185/53668818-05acb680-3c86-11e9-8130-ae1d27794d8f.png)
-
-
+![new mockup 1 copy 6](https://user-images.githubusercontent.com/42263185/53671695-a43e1500-3c90-11e9-89a3-4d53e9929180.png)
 
 * Trading user decides to buy a currency which is going to increase in her opinion.
 
-![new mockup 1 copy 5](https://user-images.githubusercontent.com/42263185/53666038-135e3e00-3c7e-11e9-801c-0b3eed215b99.png)
-![new mockup 1 copy 7](https://user-images.githubusercontent.com/42263185/53666051-21ac5a00-3c7e-11e9-812f-2ddd219cd281.png)
+![new mockup 1 copy 5](https://user-images.githubusercontent.com/42263185/53671706-b15b0400-3c90-11e9-9499-d6e876130d11.png)
+![new mockup 1 copy 7](https://user-images.githubusercontent.com/42263185/53671804-0f87e700-3c91-11e9-9ac3-75b97c96a19a.png)
+
 
 
 # User Story 3
