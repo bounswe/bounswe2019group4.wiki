@@ -26,19 +26,25 @@
 ## Flow
 * Trading user enters to the website and surfs the home page.
 
-_< Insert home page here >_
+![new mockup 2](https://user-images.githubusercontent.com/42263185/53665781-6edbfc00-3c7d-11e9-977a-19451e49c09a.png)
 
 * Trading user looks at the economic events which are related to her country.
 
-_< Insert an event page here >_
+![new mockup 1 copy](https://user-images.githubusercontent.com/42263185/53665840-9fbc3100-3c7d-11e9-8f94-fac98c34b3b4.png)
+![new mockup 1 copy 2](https://user-images.githubusercontent.com/42263185/53665886-b793b500-3c7d-11e9-9e58-5e7a46924cf4.png)
+![new mockup 1 copy 3](https://user-images.githubusercontent.com/42263185/53665923-ce3a0c00-3c7d-11e9-83d9-aaf8ca4a4e19.png)
 
 * Trading user decides to invest after reading the event and goes to her own profile.
 
-_< Insert profile page here >_
+![new mockup 1 copy 4](https://user-images.githubusercontent.com/42263185/53665966-ead64400-3c7d-11e9-8ff0-152516664d94.png)
+![new mockup 1 copy 6](https://user-images.githubusercontent.com/42263185/53665993-fc1f5080-3c7d-11e9-9cc0-119403988573.png)
+
 
 * Trading user decides to buy a currency which is going to increase in her opinion.
 
-_< Insert buying page here >_
+![new mockup 1 copy 5](https://user-images.githubusercontent.com/42263185/53666038-135e3e00-3c7e-11e9-801c-0b3eed215b99.png)
+![new mockup 1 copy 7](https://user-images.githubusercontent.com/42263185/53666051-21ac5a00-3c7e-11e9-812f-2ddd219cd281.png)
+
 
 # User Story 3
 > As a basic user, I can manually add my own investments and check my profit and loss.
