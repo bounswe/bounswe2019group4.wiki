@@ -1,4 +1,4 @@
-## 1.Irem Soysal- The Ambitious Management Graduate
+## 1.Irem Soysal - The Ambitious Management Graduate
 ![](http://www.cimtcollege.com/cimt/images/pg-diploma-business-management-1.jpg)
 ### Demographics
 
