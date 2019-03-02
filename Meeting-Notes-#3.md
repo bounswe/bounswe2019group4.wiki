@@ -36,7 +36,7 @@
 | **Act.No** |  **Person**   |     **Action**      |   **Deadline**  |
 | :---:    | :---:        | :---:              | :---:          |
 |   1    | Baturalp Yörük | Enlarge Communication Plan | 02.03.19<br/> Saturday @23.59 |
-|   2    | Emre Demircioğlu | Add team members' personal photo to README.md | 02.03.19<br/> Saturday @23.59 |
+|   2    | Muhammed Bera Kaya | Add team members' personal photo to README.md | 02.03.19<br/> Saturday @23.59 |
 |   3    | Ege Başural | Enlarge Glossary | 02.03.19<br/> Saturday @23.59 |
 |   4    | Emre Demircioğlu | Divide functional requirements into user and system req. | 02.03.19<br/> Saturday @23.59 |
 |   5    | Bahadır Hocamoğlu | Enlarge non-functional requirements | 02.03.19<br/> Saturday @23.59 |
