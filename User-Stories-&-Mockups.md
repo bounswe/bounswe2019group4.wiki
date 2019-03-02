@@ -72,6 +72,6 @@
 * Basic user decides to make a comment on that cryptocurrency.
 
 ![new mockup 2 copy 6](https://user-images.githubusercontent.com/42263185/53671390-32190080-3c8f-11e9-900a-a24778f553f3.png)
-![new mockup 2 copy 7](https://user-images.githubusercontent.com/42263185/53671408-3a713b80-3c8f-11e9-8b84-6cd057fe1ff0.png)
+![new mockup 2 copy 7](https://user-images.githubusercontent.com/42263185/53681104-7dfe9080-3cf5-11e9-99f2-dab159cb0078.png)
 ![new mockup 2 copy 8](https://user-images.githubusercontent.com/42263185/53671418-42c97680-3c8f-11e9-9cb5-430661076643.png)
-![new mockup 2 copy 9](https://user-images.githubusercontent.com/42263185/53671425-4b21b180-3c8f-11e9-860d-231c04852e88.png)
+![new mockup 2 copy 9](https://user-images.githubusercontent.com/42263185/53681105-8ce54300-3cf5-11e9-9785-1fd5c2178838.png)
