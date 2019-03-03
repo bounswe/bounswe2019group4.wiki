@@ -94,28 +94,28 @@
 
 ## **2. Nonfunctional Requirements**
 * ### **2.1 Security and Reliability**
-* **2.1.1** User data shall be processed according to 'Law on the Protection of Personal Data'.
-* **2.1.2** User's password shall be stored with encryption in the database.
-* **2.1.3** User shall get notification emails when changing their password.
-* **2.1.4** Weekly backups shall be taken in order to ensure data is safe and sound.
-* **2.1.5** In any case of server failure or any other need, the system shall be restored with any backup.
+    * **2.1.1** User data shall be processed according to 'Law on the Protection of Personal Data'.
+    * **2.1.2** User's password shall be stored with encryption in the database.
+    * **2.1.3** User shall get notification emails when changing their password.
+    * **2.1.4** Weekly backups shall be taken in order to ensure data is safe and sound.
+    * **2.1.5** In any case of server failure or any other need, the system shall be restored with any backup.
 
 * ### **2.2 Performance**
-* **2.2.1** The system should be able to respond to requests within 3 seconds.
-* **2.2.2** At least 150 requests per second should be responded.
-* **2.2.3** The system shall be able to serve at least 100000 members.
+    * **2.2.1** The system should be able to respond to requests within 3 seconds.
+    * **2.2.2** At least 150 requests per second should be responded.
+    * **2.2.3** The system shall be able to serve at least 100000 members.
 
 * ### **2.3 Availability**
-* **2.3.1** The system shall be accessible on both Android and web platform.
-* **2.3.2** The system shall support English language.
-* **2.3.3** The system should be available 99% of the time.
-* **2.3.4** In the case of failure, the system should recover in at most 30 minutes.
+    * **2.3.1** The system shall be accessible on both Android and web platform.
+    * **2.3.2** The system shall support English language.
+    * **2.3.3** The system should be available 99% of the time.
+    * **2.3.4** In the case of failure, the system should recover in at most 30 minutes.
 
 * ### **2.4 Annotations**
-* **2.4.1** The annotations shall be designed according to <a href="W3C web annotation data model" target="_blank">W3C web annotation data model</a>.
-* **2.4.2** The annotations shall be tested by the test team to ensure that they work correctly.
+    * **2.4.1** The annotations shall be designed according to <a href="W3C web annotation data model" target="_blank">W3C web annotation data model</a>.
+    * **2.4.2** The annotations shall be tested by the test team to ensure that they work correctly.
 
 * ### **2.5 Database**
-* **2.4.1** User data shall be held in a secure database.
-* **2.4.2** Database hierarchy shall be well-constructed so that it shall be efficient and protect the user's privacy.
-* **2.4.3** All changes shall be logged in a database.
+    * **2.4.1** User data shall be held in a secure database.
+    * **2.4.2** Database hierarchy shall be well-constructed so that it shall be efficient and protect the user's privacy.
+    * **2.4.3** All changes shall be logged in a database.
