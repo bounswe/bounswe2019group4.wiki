@@ -1,13 +1,24 @@
 # Glossary
-**Application**: The whole project as seen by guests, members and users<br/>
-**Event**: Events about economy that occurred posted inside the application<br/>
-**Followed User**: A user who accepted other users following request<br/>
-**Following User** A user who's following request has been accepted by other user<br/>
-**Guest**: Unregistered person<br/>
-**Significance level**: A rating system that describes the importance of an event<br/>
-**System**: The whole project, including design and functionalities<br/>
-**Trading Equipment**: Indices, stocks, ETFs, commodities, currencies, funds, bonds and cryptocurrencies<br/>
-**User**: Registered basic user or trading user<br/>
+**Application**: The whole project as seen by guests, members and users.<br/>
+**Article**: Text written by user about trading equipment.<br/>
+**Basic User**: Signed up user who can't perform investments inside the application, can be chosen during sign up.<br/>
+**Comment**: A body of text, image or links shared in response to an article.<br/>
+**Database**: An organized collection of data.<br/>
+**Day's Range**:  The range in which a trading equipment traded.  For example, a day's range that reads "48.50-51.25" means that the lowest price the trading equipment reached that day was $48.50/share and the highest price was $51.25.<br/>
+**Economic Event**: Events about economy that occurred and posted inside the application, will have a numeric result.<br/>
+**Followed User**: A user who accepted other users following request.<br/>
+**Following User** A user who's following request has been accepted by other user.<br/>
+**Guest**: Unregistered person.<br/>
+**Moving Average**: A succession of averages derived from successive segments (typically of constant size and overlapping) of a series of values. <br/>
+**Profile Page**: A page where user can see information about user and additionally change the information if it's their own profile page.<br/>
+**Prediction Rate**: A rate showed on user's profile page, calculated by their past predictions.<br/>
+**Previous Close**: What the price of a trading equipment was when the market closed on the previous trading day.<br/>
+**Semantic Search**: A prediction system to improve search accuracy by understanding the searcher's intent and the contextual meaning of terms as they appear in the searchable dataspace.<br/>
+**Significance level**: A rating system that describes the importance of an event.<br/>
+**System**: The whole project, including design and functionalities.<br/>
+**Trading Equipment**: Indices, stocks, ETFs, commodities, currencies, funds, bonds and cryptocurrencies.<br/>
+**Trading User**: Signed up user who can make investments inside the application, can be chosen during sign up.<br/>
+**User**: Registered basic user or trading user.<br/>
 
 # **Project Requirements**
 
@@ -46,7 +57,7 @@
     * **1.1.5.6** Users shall see and edit their personal information in profile page.
     * **1.1.5.7** Users shall view their old actions on their profile page. 
   * #### **1.1.6 Articles**
-    * **1.1.6.1** User shall be able to share ideas about trading equipments as articles .
+    * **1.1.6.1** User shall be able to share ideas about trading equipment as articles .
     * **1.1.6.2** User shall be able to comment on articles.
     * **1.1.6.3** User shall be able to rate articles.
   * #### **1.1.7 Portfolio**
@@ -55,13 +66,13 @@
     * **1.1.7.3** User shall be able to rename portfolio
     * **1.1.7.4** User shall be able to add trading equipment to portfolio
     * **1.1.7.5** User shall be able to share portfolio in profile page
-    * **1.1.7.6** Other users shall be able to follow user's portfolio.
+    * **1.1.7.6** Other users shall be able to follow other user's portfolio.
   * #### **1.1.8 My Investments Page**
     * **1.1.8.1** Trading users shall have my investments page.
     * **1.1.8.2** Basic users shall not have my investments page.
-    * **1.1.8.3** Trading users shall be able to invest on trading equipments in my investments page.
+    * **1.1.8.3** Trading users shall be able to invest on trading equipment in my investments page.
     * **1.1.8.4** Trading users shall be able to create a buy order for a trading equipment for a specified rate in my investments page.
-    * **1.1.8.5** Trading users shall be able to set stop/loss limits on trading equipments in my investments page.
+    * **1.1.8.5** Trading users shall be able to set stop/loss limits on trading equipment in my investments page.
   * #### **1.1.9 Profit/Loss Section**
     * **1.1.9.1** Users shall have a profit/loss section.
     * **1.1.9.2** Profit/loss section shall be private to each user.
@@ -78,11 +89,11 @@
       * **1.2.1.1.4** Day's range
       * **1.2.1.1.5** Moving averages
   * #### **1.2.2 Recommendation & Notification**                                                                          
-    * **1.2.2.1** System shall recommend portfolios, articles and trading equipment to users based on their history in the system.
+    * **1.2.2.1** System shall recommend users, portfolios, articles and trading equipment to users based on their history in the system.
     * **1.2.2.2** System shall send notification to users according to their alerts.
-    * **1.2.2.3** System shall notify trading users according to an transaction which is made because of stop/loss limit.
+    * **1.2.2.3** System shall notify trading users according to a transaction which is made because of stop/loss limit.
   * #### **1.2.3 Search**
-    * **1.2.3.1** System shaal provide searching for users, trading equipment and economic events.
+    * **1.2.3.1** System shall provide searching for users, trading equipment and economic events.
     * **1.2.3.2** System shall support semantic search.
     * **1.2.3.3** System shall sort search results by their significance level and location.
     * **1.2.3.4** System shall also sort users according to their prediction success rate
@@ -106,10 +117,11 @@
     * **2.2.3** The system shall be able to serve at least 100000 members.
 
 * ### **2.3 Availability**
-    * **2.3.1** The system shall be accessible on both Android and web platform.
+    * **2.3.1** The system shall be accessible on both native Android and web platform.
     * **2.3.2** The system shall support English language.
     * **2.3.3** The system should be available 99% of the time.
     * **2.3.4** In the case of failure, the system should recover in at most 30 minutes.
+    * **2.3.5** The system shall support Turkish characters.
 
 * ### **2.4 Annotations**
     * **2.4.1** The annotations shall be designed according to <a href="W3C web annotation data model" target="_blank">W3C web annotation data model</a>.
