@@ -28,7 +28,7 @@
 * [Assignment 1](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/Assignment1.pdf)
 * [Assignment 2](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/assignment2-Requirements_Elicitation.pdf)
 * [Assignment 3](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/Assignment3.pdf)
-* [Assignment 4](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/Cmpe352_Assignment_Design.pdf)
+* [Assignment 4](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/assignment4-software-design.pdf)
 ### :black_nib: Homeworks
 * [Favourite Repositories](https://github.com/bounswe/bounswe2019group4/wiki/Favourite-Repositories)
 * [Brief Git Guide](https://github.com/bounswe/bounswe2019group4/wiki/Brief-Git-Guide)
