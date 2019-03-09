@@ -36,9 +36,9 @@
 ## 4. Actions
 | **Act.No** |  **Person**   |     **Action**      |   **Deadline**  |
 | :---:    | :---:        | :---:              | :---:          |
-|   1    | Bahadır Hocamoğlu,<br> İbrahim Özgürcan Öztaş,<br> Taha Eyüp Korkmaz | Prepare Use Case Diagram draft | 10.02.19<br/> Sunday @23.59 |
-|   2    | Baturalp Yörük,<br> Elif Çalışkan,<br> Emre Demircioğlu | Prepare Class Diagram draft | 10.02.19<br/> Sunday @23.59 |
-|   3    | Gürkan Demir | Review and Create Use Case Diagram | 12.02.19<br/> Tuesday @17.00 |
-|   4    | Muhammed Bera Kaya,<br> Ege Başural | Review and Create Class Diagram | 12.02.19<br/> Tuesday @17.00 |
+|   1    | Bahadır Hocamoğlu,<br> İbrahim Özgürcan Öztaş,<br> Taha Eyüp Korkmaz | Prepare Use Case Diagram draft | 10.03.19<br/> Sunday @23.59 |
+|   2    | Baturalp Yörük,<br> Elif Çalışkan,<br> Emre Demircioğlu | Prepare Class Diagram draft | 10.03.19<br/> Sunday @23.59 |
+|   3    | Gürkan Demir | Review and Create Use Case Diagram | 12.03.19<br/> Tuesday @17.00 |
+|   4    | Muhammed Bera Kaya,<br> Ege Başural | Review and Create Class Diagram | 12.03.19<br/> Tuesday @17.00 |
 
 
