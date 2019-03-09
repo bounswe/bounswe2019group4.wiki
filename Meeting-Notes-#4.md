@@ -18,8 +18,8 @@
   * [Wikipedia](https://en.wikipedia.org/wiki/Use_case_diagram)
 * **2.3** Study Class Diagram and prepare a draft. Some examples from:
   * [Lucidchart tutorial](https://www.lucidchart.com/pages/uml-class-diagram)
-  * [Group 5 (2019)](https://github.com/bounswe/bounswe2018group5/wiki/Class-Diagram)
-  * [Group 4 (2019)](https://github.com/bounswe/bounswe2018group4/wiki/Class-Diagram)
+  * [Group 5 (2018)](https://github.com/bounswe/bounswe2018group5/wiki/Class-Diagram)
+  * [Group 4 (2018)](https://github.com/bounswe/bounswe2018group4/wiki/Class-Diagram)
 * **2.4** Go over previous years' sequence diagrams.
 * **2.5** Divide the team into groups and assign them to prepare Use Case and Class Diagrams until the next meeting.
 ## 3. Discussions
