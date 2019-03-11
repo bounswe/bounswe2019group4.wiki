@@ -18,7 +18,7 @@
 
 ### Story
 
-As a new business graduate, Irem wants to put her economy knowledge and her money to use. She's not really experienced at investing. 
+As a new business graduate, Irem wants to put her economy knowledge and her money to use. She's not really experienced at investing. Because she's really ambitious, she didn't stop when she bested the competition that they were in to get a job at one of the ''Big Four''. Now she wants to win at the big boyz' hood at trading.
 
 As a client she can search and follow other users who had been on point with their predictions.
 
@@ -69,6 +69,6 @@ As a client she can manage his funds, follow the economic events and make invest
 * Wants to gain enough money for military service pardon money
 
 ### Story
-Halil didn't graduate because he liked the money he earned as a pseudo full time programmer and didn't want to go to military service.
+Halil didn't graduate because he liked the money he earned as a pseudo full time programmer and didn't want to go to military service. He also wants to marry with his girlfriend that he's been together since the highschool. He really needs money for the marriage too. So he decided to give it a try on the new hot website that he can invest he heard at the job from his co-workers to achieve all of these.
 
 As a client he can manually add his own investments, check his profit&loss and make comments on trading equipment.
