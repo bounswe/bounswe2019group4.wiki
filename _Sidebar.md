@@ -16,7 +16,7 @@
 * [Project Description](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/project-description-Spring20182019_TradersPlatform.pdf)
 * [Questions and Answers about Project](https://github.com/bounswe/bounswe2019group4/wiki/Questions-and-Answers-about-Project)
 * [Requirements Analysis](https://github.com/bounswe/bounswe2019group4/wiki/Requirements-Analysis)
-* [User Personas](https://github.com/bounswe/bounswe2019group4/wiki/User-Personas)
+* [User Personas & Stories](https://github.com/bounswe/bounswe2019group4/wiki/User-Personas & Stories)
 * [User Stories & Mockups](https://github.com/bounswe/bounswe2019group4/wiki/User-Stories-&-Mockups)
 ### :telephone_receiver: Communication Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2019group4/wiki/Communication-Plan)
