@@ -44,7 +44,7 @@ As a client she can search and follow other users who had been on point with the
 
 ### Story
 
-Ramiz Dayı is a mafia don at İstanbul. He succeeded even when everybody told him he wouldn't come top of the world. He started everything when he first came to İstanbul with his luggage and his knife in his pocket, that was all he had. Now he operates a business worth millions coming from black market and he wants to use these life savings at trading. 
+Ramiz Dayı is a mafia don at İstanbul. He succeeded even when everybody told him he wouldn't come top of the world. He started everything when he first came to İstanbul with his luggage and his knife in his pocket, that was all he had. Now he operates a business worth millions coming from black market and he wants to use these black money at trading. 
 
 As a client she can manage his funds, follow the economic events and make investments. 
 
