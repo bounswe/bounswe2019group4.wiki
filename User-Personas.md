@@ -23,19 +23,17 @@ As a new business graduate, Irem wants to put her economy knowledge and her mone
 As a client she can search and follow other users who had been on point with their predictions.
 
 
-## 2.Valentin Yılmaz - The Expert
-![](https://5.dbstatic.no/67224159.jpg?imageId=67224159&x=0&y=10.240963855422&cropw=100&croph=39.424364123159&width=640&height=385)
+## 2.Ramiz Karaeski - The Expert
+![](https://steamuserimages-a.akamaihd.net/ugc/83723269581422338/4554751BC3BBA80C51FE72274970DDED4B14EF5B/)
 ### Demographics
 
-* Unemployed, she was forced to leave her job because she is transgender
+* Self Employed, has his own mafia
 
-* Used to be a teacher
-
-* 34 years old
+* 63 years old
 
 * Registered to system as a Trader User
 
-* Has 10 years of trading experience
+* Has 23 years of trading experience
 
 ### Goals
 
@@ -46,9 +44,9 @@ As a client she can search and follow other users who had been on point with the
 
 ### Story
 
-Valentin has just been forced to resign. She doesn't want to be forced to work a sex worker and wants to use her life savings at trading. 
+Ramiz Dayı is a mafia don at İstanbul. He succeeded even when everybody told him he wouldn't come top of the world. He started everything when he first came to İstanbul with his luggage and his knife in his pocket, that was all he had. Now he operates a business worth millions coming from black market and he wants to use these life savings at trading. 
 
-As a client she can manage her funds, follow the economic events and make investments. 
+As a client she can manage his funds, follow the economic events and make investments. 
 
 ## 3.Halil PeanutButter- The Military Service Postponer
 
