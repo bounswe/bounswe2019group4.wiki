@@ -11,7 +11,7 @@
 
 * Basic user searches for the users with high prediction rates.
 
-![search](https://user-images.githubusercontent.com/36932896/53638442-50eba880-3c37-11e9-90ff-a2587a6d666c.PNG)
+![search](https://user-images.githubusercontent.com/36932896/54233201-7d4bd280-451d-11e9-8689-0c754eee6808.PNG)
 
 * Basic user clicks on an user.
 
