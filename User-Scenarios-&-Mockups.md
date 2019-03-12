@@ -1,4 +1,4 @@
-# User Scenario 1
+# Search and Follow Other User
 > As a basic user, I can search and follow other users who are on point with their predictions, so that I save much money by looking their portfolios.
 ## Flow
 * Basic user enters to the website and enters her credientials to login.
@@ -21,7 +21,7 @@
 
 ![after-follow](https://user-images.githubusercontent.com/36932896/53638454-6234b500-3c37-11e9-972f-cec6ef323892.PNG)
 
-# User Scenario 2
+# Manage Funds, Follow Economic Events, Make Investments
 > As a trading user, I can manage my funds, follow the economic events and make investments.
 ## Flow
 * Trading user enters to the website and surfs the home page.
@@ -45,7 +45,7 @@
 
 
 
-# User Scenario 3
+# Manually add investments, Check Profit and Make Comments
 > As a basic user, I can manually add my own investments, check my profit/loss and make comments on trading equipment.
 ## Flow
 * Basic user enters to the website and greeted with home page.
