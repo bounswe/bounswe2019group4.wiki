@@ -20,6 +20,8 @@
 
 As a new business graduate, Irem wants to put her economy knowledge and her money to use. She's not really experienced at investing. Because she's really ambitious, she didn't stop when she bested the competition that they were in to get a job at one of the ''Big Four''. Now she wants to win at the big boyz' hood at trading.
 
+### Acceptance Criteria 
+
 As a client she can search and follow other users who had been on point with their predictions.
 
 
@@ -46,6 +48,8 @@ As a client she can search and follow other users who had been on point with the
 
 Ramiz Dayı is a mafia don at İstanbul. He succeeded even when everybody told him he wouldn't come top of the world. He started everything when he first came to İstanbul with his luggage and his knife in his pocket, that was all he had. Now he operates a business worth millions coming from black market and he wants to use these black money at trading. 
 
+### Acceptance Criteria 
+
 As a client she can manage his funds, follow the economic events and make investments. 
 
 ## 3.Halil PeanutButter- The Military Service Postponer
@@ -70,5 +74,7 @@ As a client she can manage his funds, follow the economic events and make invest
 
 ### Story
 Halil didn't graduate because he liked the money he earned as a pseudo full time programmer and didn't want to go to military service. He also wants to marry with his girlfriend that he's been together since the highschool. He really needs money for the marriage too. So he decided to give it a try on the new hot website that he can invest he heard at the job from his co-workers to achieve all of these.
+
+### Acceptance Criteria 
 
 As a client he can manually add his own investments, check his profit&loss and make comments on trading equipment.
