@@ -15,11 +15,11 @@
 
 * Basic user clicks on an user.
 
-![bef-follow](https://user-images.githubusercontent.com/36932896/53638447-58ab4d00-3c37-11e9-8b43-bf7ea1df93a3.PNG)
+![BEFORE](https://user-images.githubusercontent.com/36932896/54233099-45448f80-451d-11e9-95b4-63a084a17584.PNG)
 
 * Basic user now started to follow that user.
 
-![after-follow](https://user-images.githubusercontent.com/36932896/53638454-6234b500-3c37-11e9-972f-cec6ef323892.PNG)
+![AFTER](https://user-images.githubusercontent.com/36932896/54233042-2645fd80-451d-11e9-90eb-decbcb561308.PNG)
 
 # Manage Funds, Follow Economic Events, Make Investments
 > As a trading user, I can manage my funds, follow the economic events and make investments.
