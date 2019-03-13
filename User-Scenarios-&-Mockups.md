@@ -24,7 +24,7 @@
 # Manage Funds, Follow Economic Events, Make Investments
 > As a trading user, I can manage my funds, follow the economic events and make investments.
 ## Flow
-* Trading user enters to the website and surfs the home page.
+* Ramiz Karaeski enters to the website and surfs the home page.
 
 ![new mockup 2](https://user-images.githubusercontent.com/42263185/53665781-6edbfc00-3c7d-11e9-977a-19451e49c09a.png)
 
@@ -52,7 +52,7 @@
 
 ![new mockup 2 copy 2](https://user-images.githubusercontent.com/42263185/53671119-1e20cf00-3c8e-11e9-92fc-9614822faf92.png)
 
-* Halil PeanutButter searches for a cryptocurrency named bitcoin.
+* Halil PeanutButter searches for a cryptocurrency named "Bitcoin".
 
 ![new mockup 2 copy 3](https://user-images.githubusercontent.com/42263185/53671142-309b0880-3c8e-11e9-939a-144bc1c49392.png)
 
