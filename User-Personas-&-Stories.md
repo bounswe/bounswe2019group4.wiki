@@ -22,8 +22,13 @@ As a new business graduate, Irem wants to put her economy knowledge and her mone
 
 ### Acceptance Criteria 
 
-As a client she can search and follow other users who had been on point with their predictions.
+* As a client she can login.
 
+* As a client she can search other users.
+
+* As a client she can filter her searches by prediction rates and other things.
+
+* As a client she can follow users which she thinks who had been on point with their predictions.
 
 ## 2.Ramiz Karaeski - The Expert
 ![](https://steamuserimages-a.akamaihd.net/ugc/83723269581422338/4554751BC3BBA80C51FE72274970DDED4B14EF5B/)
@@ -50,7 +55,15 @@ Ramiz Dayı is a mafia don at İstanbul. He succeeded even when everybody told h
 
 ### Acceptance Criteria 
 
-As a client she can manage his funds, follow the economic events and make investments. 
+* As a client he can login.
+
+* As a client he can manage his funds by adding or withdrawing money to his account.
+
+* As a client he can follow the economic events . 
+
+* As a client he can filter the economic events that he's interested in. 
+
+* As a client and make investments by buying or selling the equipment he wants.
 
 ## 3.Halil PeanutButter- The Military Service Postponer
 
@@ -77,4 +90,12 @@ Halil didn't graduate because he liked the money he earned as a pseudo full time
 
 ### Acceptance Criteria 
 
-As a client he can manually add his own investments, check his profit&loss and make comments on trading equipment.
+* As a client he can sign up.
+
+* As a client he can login.
+
+* As a client he can manually add his own investments(buy or sell moves) to his profile. 
+
+* As a client he can check his profit&loss rate.
+
+* As a client he can make comments on trading equipment.
