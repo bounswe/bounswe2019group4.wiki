@@ -46,3 +46,6 @@
 |   9   | Gürkan Demir | Follow user sequence diagram draft | 16.03.19<br/> Saturday @23.59 |
 |   10   | İbrahim Özgürcan Öztaş | Edit portfolio sequence diagram draft | 16.03.19<br/> Saturday @23.59 |
 |   11   | Ege Başural | Design of sequence diagrams | 17.03.19<br/> Sunday @23.59 |
+| 12 | Baturalp Yörük | Make scenarios related with personas | 17.03.19 <br> Sunday @23.59 |
+| 13 | Taha Eyüp Korkmaz | Acceptence criteria | 17.03.19 <br> Sunday @23.59 |
+| 14 | Taha Eyüp Korkmaz | Detailed personas and new persona for Valentin Yılmaz | 17.03.19 <br> Sunday @23.59 |
