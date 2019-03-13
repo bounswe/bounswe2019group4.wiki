@@ -30,6 +30,12 @@ As a new business graduate, Irem wants to put her economy knowledge and her mone
 
 * As a client she can follow users which she thinks who had been on point with their predictions.
 
+### Scenario - Search, Filter and Follow Other Users
+
+As a basic user, she can search and follow other users who are on point with their predictions, so that she save much money by looking their portfolios before making an investment. 
+
+Irem Soysal enters to the website and enters her credentials to login. Irem Soysal is greeted by the home page. Irem Soysal searches for the users with high prediction rates for EURO. Irem Soysal clicks on an user named Kenneth Arrow. Irem Soysal now started to follow Kenneth. Since she wanted to learn more on investing, now she'll follow closely how Kenneth invests or now to learn the tricks.
+
 ## 2.Ramiz Karaeski - The Expert
 ![](https://steamuserimages-a.akamaihd.net/ugc/83723269581422338/4554751BC3BBA80C51FE72274970DDED4B14EF5B/)
 ### Demographics
@@ -65,6 +71,12 @@ Ramiz Dayı is a mafia don at İstanbul. He succeeded even when everybody told h
 
 * As a client and make investments by buying or selling the equipment he wants.
 
+### Scenario - Manage Funds, Follow Economic Events and Make Investments
+
+As a trading user, he can manage my funds, follow the economic events and make investments. 
+
+Ramiz Karaeski enters to the website and surfs the home page. Ramiz Karaeski looks at the economic events. He filters  which are related to his country(Turkey) with significance level 2-3. After seeing the recent news Ramiz Karaeski decides to invest after reading the event and goes to his own profile. Ramiz Karaeski decides to buy a currency(EURO) which is going to increase in his opinion. 
+
 ## 3.Halil PeanutButter- The Military Service Postponer
 
 ### Demographics
@@ -99,3 +111,9 @@ Halil didn't graduate because he liked the money he earned as a pseudo full time
 * As a client he can check his profit&loss rate.
 
 * As a client he can make comments on trading equipment.
+
+### Scenario - Manually add investments, Check Profit&Loss and Make Comments
+
+As a basic user, Halil can manually add his own investments, check his profit/loss and make comments on trading equipment. 
+
+Halil PeanutButter enters to the website and greeted with home page. Halil PeanutButter searches for a cryptocurrency named "Bitcoin". Halil PeanutButter clicks on the currency(BTC) that he has bought and sees that it was decreased a lot, also makes a prediction. Halil PeanutButter decides to go to the page that he will manually add how much he has bought. Halil PeanutButter can now observe how much he has lost. Halil PeanutButter decides to make a comment on that cryptocurrency. 
