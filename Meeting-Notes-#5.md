@@ -40,7 +40,7 @@
 |   3    | Baturalp Yörük | Sign up sequence diagram draft | 16.03.19<br/> Saturday @23.59 |
 |   4    | Taha Eyüp Korkmaz | Search and sort sequence diagram draft | 16.03.19<br/> Saturday @23.59 |
 |   5    | Muhammed Bera Kaya | Make investment sequence diagram draft | 16.03.19<br/> Saturday @23.59 |
-|   6    | Emre Demircioğlu | Set alarm sequence diagram draft | 16.03.19<br/> Saturday @23.59 |
+|   6    | Emre Demircioğlu | Set stop/loss limit sequence diagram draft | 16.03.19<br/> Saturday @23.59 |
 |   7    | Bahadır Hocamoğlu | Comment on trading equipment sequence diagram draft | 16.03.19<br/> Saturday @23.59 |
 |   8    | Elif Çalışkan | Manual addition to profit/loss sequence diagram draft | 16.03.19<br/> Saturday @23.59 |
 |   9   | Gürkan Demir | Follow user sequence diagram draft | 16.03.19<br/> Saturday @23.59 |
