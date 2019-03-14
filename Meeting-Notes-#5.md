@@ -1,6 +1,6 @@
 ## 1. Meeting Details
 * **Location:** Boğaziçi University, Computer Engineering Department, A6
-* **Date:** 12.02.19
+* **Date:** 12.03.19
 * **Time:** 17.00-18.00
 ###  Participants
 * Bahadır Hocamoğlu _(Communicator)_
