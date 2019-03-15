@@ -18,6 +18,8 @@
 * [Requirements Analysis](https://github.com/bounswe/bounswe2019group4/wiki/Requirements-Analysis)
 * [User Personas & Stories](https://github.com/bounswe/bounswe2019group4/wiki/User-Personas-&-Stories)
 * [User Scenarios & Mockups](https://github.com/bounswe/bounswe2019group4/wiki/User-Scenarios-&-Mockups)
+* **Diagrams**
+  * [Use Case Diagram](https://github.com/bounswe/bounswe2019group4/wiki/Use-Case-Diagram)
 ### :telephone_receiver: Communication Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2019group4/wiki/Communication-Plan)
 ### :calendar: Meetings
