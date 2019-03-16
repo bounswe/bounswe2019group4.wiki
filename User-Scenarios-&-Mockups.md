@@ -9,17 +9,17 @@
 
 ![home](https://user-images.githubusercontent.com/36932896/53638434-48936d80-3c37-11e9-9dd2-6a72eed1b709.PNG)
 
-* Irem Soysal searches for the users with high prediction rates for EURO.
+* Irem Soysal searches for the users with high prediction rates for EURO/USD.
 
-![search](https://user-images.githubusercontent.com/36932896/54233201-7d4bd280-451d-11e9-8689-0c754eee6808.PNG)
+![search](https://user-images.githubusercontent.com/36932896/54475299-d60eba00-4800-11e9-96a9-5327f9e7fa50.PNG)
 
 * Irem Soysal clicks on an user named Kenneth Arrow.
 
-![BEFORE](https://user-images.githubusercontent.com/36932896/54233099-45448f80-451d-11e9-95b4-63a084a17584.PNG)
+![bef-follow](https://user-images.githubusercontent.com/36932896/54475312-ee7ed480-4800-11e9-8bc8-827d70d7c4fc.PNG)
 
 * Irem Soysal now started to follow Kenneth.
 
-![AFTER](https://user-images.githubusercontent.com/36932896/54233042-2645fd80-451d-11e9-90eb-decbcb561308.PNG)
+![after-follow](https://user-images.githubusercontent.com/36932896/54475320-fb9bc380-4800-11e9-9868-f2731866ed42.PNG)
 
 # Manage Funds, Follow Economic Events, Make Investments
 > As a trading user, I can manage my funds, follow the economic events and make investments.
