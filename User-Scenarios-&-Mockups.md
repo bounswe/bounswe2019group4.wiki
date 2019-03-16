@@ -52,28 +52,30 @@
 ## Flow
 * Halil PeanutButter enters to the website and greeted with home page.
 
-![new mockup 2 copy 2](https://user-images.githubusercontent.com/42263185/53671119-1e20cf00-3c8e-11e9-92fc-9614822faf92.png)
+![New Mockup 2 copy 2](https://user-images.githubusercontent.com/42263185/54475104-8fb85b80-47fe-11e9-94fe-ea4d91ce11d6.png)
+
 
 * Halil PeanutButter searches for a cryptocurrency named "Bitcoin".
 
-![new mockup 2 copy 3](https://user-images.githubusercontent.com/42263185/53671142-309b0880-3c8e-11e9-939a-144bc1c49392.png)
+![New Mockup 2 copy 3](https://user-images.githubusercontent.com/42263185/54475106-9b0b8700-47fe-11e9-8821-b95052432e13.png)
 
 * Halil PeanutButter clicks on the currency(BTC) that he has bought and sees that it was decreased a lot, also makes a prediction.
 
-![new mockup 2 copy 4](https://user-images.githubusercontent.com/42263185/53671159-3db7f780-3c8e-11e9-950c-42152463836a.png)
+![New Mockup 2 copy 4](https://user-images.githubusercontent.com/42263185/54475110-abbbfd00-47fe-11e9-96fb-aa5def811b65.png)
 
 * Halil PeanutButter decides to go to the page that he will manually add how much he has bought.
 
-![new mockup 2 copy 5](https://user-images.githubusercontent.com/42263185/53671220-82439300-3c8e-11e9-8f8b-08e7a9fe0207.png)
-![new mockup 1 copy 8](https://user-images.githubusercontent.com/42263185/53671233-912a4580-3c8e-11e9-8e3b-acc79b6c6001.png)
-![new mockup 1 copy 9](https://user-images.githubusercontent.com/42263185/53671260-ab642380-3c8e-11e9-98ca-4c046e3bb731.png)
-![new mockup 1 copy 10](https://user-images.githubusercontent.com/42263185/53671277-ba4ad600-3c8e-11e9-8669-9daf1e0ad884.png)
+![New Mockup 2 copy 5](https://user-images.githubusercontent.com/42263185/54475123-bececd00-47fe-11e9-89b3-9ba43259b078.png)
+![New Mockup 1 copy 8](https://user-images.githubusercontent.com/42263185/54475128-cb532580-47fe-11e9-9639-bb2553e30ad2.png)
+![New Mockup 1 copy 9](https://user-images.githubusercontent.com/42263185/54475132-d908ab00-47fe-11e9-9863-03b0142a93c9.png)
+![New Mockup 1 copy 10](https://user-images.githubusercontent.com/42263185/54475138-e2921300-47fe-11e9-8efc-b4a51ac7a380.png)
 * Halil PeanutButter can now observe how much he has lost.
 
-![new mockup 1 copy 11](https://user-images.githubusercontent.com/42263185/53671289-c5056b00-3c8e-11e9-80a2-96179c260d0a.png)
+![New Mockup 1 copy 11](https://user-images.githubusercontent.com/42263185/54475143-ec1b7b00-47fe-11e9-8713-dd80cd509f73.png)
+
 * Halil PeanutButter decides to make a comment on that cryptocurrency.
 
-![new mockup 2 copy 6](https://user-images.githubusercontent.com/42263185/53671390-32190080-3c8f-11e9-900a-a24778f553f3.png)
-![new mockup 2 copy 7](https://user-images.githubusercontent.com/42263185/53681104-7dfe9080-3cf5-11e9-99f2-dab159cb0078.png)
-![new mockup 2 copy 8](https://user-images.githubusercontent.com/42263185/53671418-42c97680-3c8f-11e9-9cb5-430661076643.png)
-![new mockup 2 copy 9](https://user-images.githubusercontent.com/42263185/53681105-8ce54300-3cf5-11e9-9785-1fd5c2178838.png)
+![New Mockup 2 copy 6](https://user-images.githubusercontent.com/42263185/54475145-f8073d00-47fe-11e9-9cae-274c619329d3.png)
+![New Mockup 2 copy 7](https://user-images.githubusercontent.com/42263185/54475150-005f7800-47ff-11e9-828d-53c0c3b162fb.png)
+![New Mockup 2 copy 8](https://user-images.githubusercontent.com/42263185/54475152-0a817680-47ff-11e9-9abd-05b9ab6c4e2d.png)
+![New Mockup 2 copy 9](https://user-images.githubusercontent.com/42263185/54475155-13724800-47ff-11e9-906d-19bdc35e26e1.png)
