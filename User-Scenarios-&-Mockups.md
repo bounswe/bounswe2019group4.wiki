@@ -26,23 +26,25 @@
 ## Flow
 * Ramiz Karaeski enters to the website and surfs the home page.
 
-![new mockup 2](https://user-images.githubusercontent.com/42263185/53665781-6edbfc00-3c7d-11e9-977a-19451e49c09a.png)
+![New Mockup 2 copy 10](https://user-images.githubusercontent.com/42263185/54475043-bb871180-47fd-11e9-8c3f-b53385acb61a.png)
 
 * Ramiz Karaeski looks at the economic events which are related to his country(Turkey) with significance level 2-3.
 
-![new mockup 1 copy](https://user-images.githubusercontent.com/42263185/53665840-9fbc3100-3c7d-11e9-8f94-fac98c34b3b4.png)
-![new mockup 1 copy 2](https://user-images.githubusercontent.com/42263185/53665886-b793b500-3c7d-11e9-9e58-5e7a46924cf4.png)
-![new mockup 1 copy 3](https://user-images.githubusercontent.com/42263185/53665923-ce3a0c00-3c7d-11e9-83d9-aaf8ca4a4e19.png)
+
+![New Mockup 2 copy 11](https://user-images.githubusercontent.com/42263185/54475052-d8bbe000-47fd-11e9-828f-b3806605eed7.png)
+![New Mockup 2 copy 12](https://user-images.githubusercontent.com/42263185/54475056-ea04ec80-47fd-11e9-8e83-0408b2371f9b.png)
+![New Mockup 1 copy 3](https://user-images.githubusercontent.com/42263185/54475058-fa1ccc00-47fd-11e9-84a9-adfdb0a8355c.png)
 
 * Ramiz Karaeski decides to invest after reading the event and goes to his own profile.
 
-![new mockup 1 copy 6](https://user-images.githubusercontent.com/42263185/53671695-a43e1500-3c90-11e9-89a3-4d53e9929180.png)
+![New Mockup 1 copy](https://user-images.githubusercontent.com/42263185/54475061-056ff780-47fe-11e9-880a-bda28849f506.png)
+![New Mockup 1 copy 6](https://user-images.githubusercontent.com/42263185/54475065-1d477b80-47fe-11e9-90d5-0e499d15ec03.png)
+
 
 * Ramiz Karaeski decides to buy a currency(EURO) which is going to increase in her opinion.
 
-![new mockup 1 copy 5](https://user-images.githubusercontent.com/42263185/53671706-b15b0400-3c90-11e9-9499-d6e876130d11.png)
-![new mockup 1 copy 7](https://user-images.githubusercontent.com/42263185/53671804-0f87e700-3c91-11e9-9ac3-75b97c96a19a.png)
-
+![New Mockup 1 copy 5](https://user-images.githubusercontent.com/42263185/54475075-3bad7700-47fe-11e9-81c2-b85455d49a56.png)
+![New Mockup 1 copy 7](https://user-images.githubusercontent.com/42263185/54475079-47993900-47fe-11e9-9d28-1bbc746be764.png)
 
 
 # Manually add investments, Check Profit and Make Comments
