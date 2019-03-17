@@ -1,3 +1,5 @@
+## Sign Up
+![Sign Up](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/sequenceDiagrams/signUp.png)
 ## Comment on a trading equipment
 ![Comment on a trading equipment](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/sequenceDiagrams/commentOnTradingEquipment.png)
 ## Manual addition to profit/loss
