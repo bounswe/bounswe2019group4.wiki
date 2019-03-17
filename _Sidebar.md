@@ -20,6 +20,7 @@
 * [User Scenarios & Mockups](https://github.com/bounswe/bounswe2019group4/wiki/User-Scenarios-&-Mockups)
 * **Diagrams**
   * [Use Case Diagram](https://github.com/bounswe/bounswe2019group4/wiki/Use-Case-Diagram)
+  * [Sequence Diagrams](https://github.com/bounswe/bounswe2019group4/wiki/Sequence-Diagrams)
 ### :telephone_receiver: Communication Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2019group4/wiki/Communication-Plan)
 ### :calendar: Meetings
