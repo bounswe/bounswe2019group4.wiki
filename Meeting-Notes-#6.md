@@ -14,7 +14,7 @@
 ## 2. Agenda
 * **2.1** Read the customer feedback.
 ## 3. Discussions
-* **3.1** Revised the feedback.
+* **3.1** Revised the customer feedback.
 ## 4. Actions
 | **Act.No** |  **Person**   |     **Action**      |   **Deadline**  |
 | :---:    | :---:        | :---:              | :---:          |
