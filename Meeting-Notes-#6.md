@@ -18,7 +18,7 @@
 ## 4. Actions
 | **Act.No** |  **Person**   |     **Action**      |   **Deadline**  |
 | :---:    | :---:        | :---:              | :---:          |
-|   1    | Elif Çalışkan,<br>Baturalp Yörük,<br>Emre Demircioğlu | Revise connections between classes in class diagram | not specified |
+|   1    | Elif Çalışkan,<br>Baturalp Yörük,<br>Emre Demircioğlu | Revise connections between classes and class methods in class diagram | not specified |
 |   2    | Bahadır Hocamoğlu | Change methods used in comment on trading equipment sequence diagram | not specified |
 |   3    | Gürkan Demir | Replace UI and Database classes with existing ones and revise alternative relationships in follow other users sequence diagram | not specified |
 |   4    | İbrahim Özgürcan Öztaş | Replace Database class and revise alternative relationship in edit portfolio trading equipment | not specified |
