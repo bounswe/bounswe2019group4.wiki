@@ -18,11 +18,11 @@
 ## 4. Actions
 | **Act.No** |  **Person**   |     **Action**      |   **Deadline**  |
 | :---:    | :---:        | :---:              | :---:          |
-|   1    | Elif Çalışkan,<br>Baturalp Yörük,<br>Emre Demircioğlu | Revise connections between classes and class methods in class diagram | not specified |
-|   2    | Bahadır Hocamoğlu | Change methods used in comment on trading equipment sequence diagram | not specified |
-|   3    | Gürkan Demir | Replace UI and Database classes with existing ones and revise alternative relationships in follow other users sequence diagram | not specified |
-|   4    | İbrahim Özgürcan Öztaş | Replace Database class and revise alternative relationship in edit portfolio trading equipment | not specified |
-|   5    | Muhammed Bera Kaya | Remove Transaction class and make User class add transaction to itself in make investment sequence diagram | not specified |
-|   6    | İbrahim Özgürcan Öztaş,<br>Taha Eyüp Korkmaz,<br>Bahadır Hocamoğlu | Remove search via trading equipment from use case diagram | not specified |
-|   7    | İbrahim Özgürcan Öztaş,<br>Taha Eyüp Korkmaz,<br>Bahadır Hocamoğlu | Change 'manual investing' to ' manual entry for profil/loss calc' in use case diagram | not specified |
-|   8    | Everyone | Revise sequence diagrams assigned to you in <a href="https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%235#4-actions">the previous meeting</a> according to class diagram | not specified |
+|   1    | Elif Çalışkan,<br>Baturalp Yörük,<br>Emre Demircioğlu | Revise connections between classes and class methods in class diagram | 24.03.19<br>Sunday<br>@23.30 |
+|   2    | Bahadır Hocamoğlu | Change methods used in comment on trading equipment sequence diagram | 24.03.19<br>Sunday<br>@23.30 |
+|   3    | Gürkan Demir | Replace UI and Database classes with existing ones and revise alternative relationships in follow other users sequence diagram | 24.03.19<br>Sunday<br>@23.30 |
+|   4    | İbrahim Özgürcan Öztaş | Replace Database class and revise alternative relationship in edit portfolio trading equipment | 24.03.19<br>Sunday<br>@23.30 |
+|   5    | Muhammed Bera Kaya | Remove Transaction class and make User class add transaction to itself in make investment sequence diagram | 24.03.19<br>Sunday<br>@23.30 |
+|   6    | İbrahim Özgürcan Öztaş,<br>Taha Eyüp Korkmaz,<br>Bahadır Hocamoğlu | Remove search via trading equipment from use case diagram | 24.03.19<br>Sunday<br>@23.30 |
+|   7    | İbrahim Özgürcan Öztaş,<br>Taha Eyüp Korkmaz,<br>Bahadır Hocamoğlu | Change 'manual investing' to ' manual entry for profil/loss calc' in use case diagram | 24.03.19<br>Sunday<br>@23.30 |
+|   8    | Everyone | Revise sequence diagrams assigned to you in <a href="https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%235#4-actions">the previous meeting</a> according to class diagram | 24.03.19<br>Sunday<br>@23.30 |
