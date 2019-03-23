@@ -3,7 +3,7 @@
 ## Comment on a trading equipment
 ![Comment on a trading equipment](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/sequenceDiagrams/commentOnTradingEquipment.png)
 ## Manual addition to profit/loss
-![Manual addition to profit/loss](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/sequenceDiagrams/manualAdditionToProfitLoss.png)
+![Manual Addition to Profit_Loss](https://user-images.githubusercontent.com/42263185/54865841-f00a4880-4d7c-11e9-8846-3cbd74b51d2f.png)
 ## Add stop/loss
 ![Add stop/loss](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/sequenceDiagrams/addStopLoss.png)
 ## Follow Other Users
