@@ -7,7 +7,7 @@
 ## Add stop/loss
 ![Add stop/loss](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/sequenceDiagrams/addStopLoss.png)
 ## Follow Other Users
-![Follow other users](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/sequenceDiagrams/followUser.png)
+![Follow other users](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/sequenceDiagrams/followSeq.png)
 ## Edit Portfolio
 ![Edit portfolio](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/sequenceDiagrams/Sequence%20Diagrams_%20Edit%20PortFolio.png)
 ## Make Investment
