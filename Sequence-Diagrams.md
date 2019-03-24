@@ -13,4 +13,4 @@
 ## Make Investment
 ![Make investment](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/sequenceDiagrams/makeInvestment.png)
 ## Search and Sort Users
-![Search and sort users](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/sequenceDiagrams/Search and Sort Users_v2.png)
+![Search and sort users](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/sequenceDiagrams/Search%20and%20Sort%20Users_v2.png?raw=true)
