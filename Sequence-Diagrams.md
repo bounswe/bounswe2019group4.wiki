@@ -11,6 +11,6 @@
 ## Edit Portfolio
 ![Edit portfolio](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/sequenceDiagrams/Sequence%20Diagrams_%20Edit%20PortFolio.png)
 ## Make Investment
-![Make investment](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/sequenceDiagrams/makeInvestment.png)
+![Make investment](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/sequenceDiagrams/Make_Investment.png)
 ## Search and Sort Users
 ![Search and sort users](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/sequenceDiagrams/searchAndSortUsers.png)
