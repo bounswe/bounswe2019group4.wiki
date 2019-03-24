@@ -9,7 +9,7 @@
 ## Follow Other Users
 ![Follow other users](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/sequenceDiagrams/followUser.png)
 ## Edit Portfolio
-![Edit portfolio](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/sequenceDiagrams/editPortfolio.png)
+![Edit portfolio](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/sequenceDiagrams/Sequence%20Diagrams_%20Edit%20PortFolio.png)
 ## Make Investment
 ![Make investment](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/sequenceDiagrams/makeInvestment.png)
 ## Search and Sort Users
