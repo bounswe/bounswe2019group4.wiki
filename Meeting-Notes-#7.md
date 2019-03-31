@@ -10,7 +10,7 @@
 * Muhammed Bera Kaya
 * Elif Çalışkan
 ## 2. Agenda
-* **2.1** Read the Milestone1 assignment.
+* **2.1** Read the [Milestone1 assignment](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/Milestone_1.pdf).
 * **2.2** Go over some Milestone documents of previous years to gain insight about the report.
 * **2.3** Find a project name.
 * **2.4** Create a project logo.
