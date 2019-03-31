@@ -44,4 +44,5 @@
 |   4    | Bahadır Hocamoğlu,<br> Ege Başural,<br> Muhammed Bera Kaya,<br> İbrahim Özgürcan Öztaş | Deliverables for Milestone1 | 31.03.19<br/> Sunday @23.59 |
 |   5    | Everyone | Summary of work done for Milestone1 | 31.03.19<br/> Sunday @23.59 |
 |   6    | Elif Çalışkan | Create a poll for project names | 31.03.19<br/> Sunday @20.59 |
+| 7 | Emre Demircioğlu | Organize the Class Diagram | 31.03.19<br> Sunday @23.59 |
 
