@@ -17,6 +17,7 @@ Group plans to communicate through Face-to-face meetings at Campus area on **Tue
 * [Muhammed Bera Kaya](https://github.com/bounswe/bounswe2019group4/wiki/Muhammed-Bera-Kaya)
 * [Gürkan Demir](https://github.com/bounswe/bounswe2019group4/wiki/Gürkan-Demir)
 * [İbrahim Özgürcan Öztaş](https://github.com/bounswe/bounswe2019group4/wiki/%C4%B0brahim-%C3%96zg%C3%BCrcan-%C3%96zta%C5%9F)
+* [İsmail Levent Baş](https://github.com/bounswe/bounswe2019group4/wiki/%C4%B0smail-Levent-Ba%C5%9F)
 * [Ege Başural](https://github.com/bounswe/bounswe2019group4/wiki/Ege-Başural)
 * [Emre Demircioğlu](https://github.com/bounswe/bounswe2019group4/wiki/Emre-Demircio%C4%9Flu)
 
