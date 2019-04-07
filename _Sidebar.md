@@ -35,6 +35,7 @@
 * [Meeting Notes #5](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%235)
 * [Meeting Notes #6](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%236)
 * [Meeting Notes #7](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%237)
+* [Meeting Notes #8](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%238)
 ### :scroll: Assignments
 * [Assignment 1](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/assignment1.pdf)
 * [Assignment 2](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/assignment2-Requirements_Elicitation.pdf)
