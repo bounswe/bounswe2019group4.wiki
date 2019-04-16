@@ -40,10 +40,10 @@
 ### :scroll: Assignments
 * [Assignment 1](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/assignment1.pdf)
 * [Assignment 2](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/assignment2-Requirements_Elicitation.pdf)
-* [Assignment 3](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/assignment3.pdf)
+* [Assignment 3](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/assignment3-scenarios-mockups.pdf)
 * [Assignment 4](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/assignment4-software-design.pdf)
-* [Assignment 5](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/Milestone_1.pdf)
-* [Assignment 6](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/assignment6.pdf)
+* [Assignment 5](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/assignment5-Milestone_1.pdf)
+* [Assignment 6](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/assignment6-Project-Plan.pdf)
 ### :black_nib: Homeworks
 * [Favourite Repositories](https://github.com/bounswe/bounswe2019group4/wiki/Favourite-Repositories)
 * [Brief Git Guide](https://github.com/bounswe/bounswe2019group4/wiki/Brief-Git-Guide)
