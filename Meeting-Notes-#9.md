@@ -40,8 +40,8 @@
 | **Act.No** |  **Person**   |     **Action**      |   **Deadline**  |
 | :---:    | :---:        | :---:              | :---:          |
 |   1    | İsmail Levent Baş | Change the project plan according to feedback | 28.04.19<br/> Sunday @23.59 |
-| 2 |  Bahadır Hocamoğlu | Initialize backend part of the assignment 7, practice-app | 19.04.19<br> Friday @23.59 |
-| 3 |  Bahadır Hocamoğlu<br> Ege Başural | Initialize frontend part of the assignment 7, practice-app | 19.04.19<br> Friday @23.59 |
+| 2 |  Bahadır Hocamoğlu | Initialize back-end part of the assignment 7, practice-app | 19.04.19<br> Friday @23.59 |
+| 3 |  Bahadır Hocamoğlu<br> Ege Başural | Initialize front-end part of the assignment 7, practice-app | 19.04.19<br> Friday @23.59 |
 | 4 | Bahadır Hocamoğlu | Create an Amazon AWS EC2 instance | 19.04.19<br> Friday @23.59 |
 | 5 | Ege Başural<br> İbrahim Özgürcan Öztaş | Draft front-end development for application | 28.04.19<br/> Sunday @23.59 |
 | 6 | Bahadır Hocamoğlu<br> Ege Başural<br> Gürkan Demir<br> İbrahim Özgürcan Öztaş | Sign up/login functionality | 28.04.19<br/> Sunday @23.59 |
