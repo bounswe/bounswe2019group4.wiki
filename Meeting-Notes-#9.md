@@ -46,4 +46,4 @@
 | 5 | Ege Başural<br> İbrahim Özgürcan Öztaş | Draft front-end development for application | 28.04.19<br/> Sunday @23.59 |
 | 6 | Bahadır Hocamoğlu<br> Ege Başural<br> Gürkan Demir<br> İbrahim Özgürcan Öztaş | Sign up/login functionality | 28.04.19<br/> Sunday @23.59 |
 | 7 | İsmail Levent Baş<br> Muhammed Bera Kaya<br> Elif Çalışkan | Search for trading equipment functionality | 28.04.19<br/> Sunday @23.59 |
-| 8 | Batural Yörük<br> Emre Demircioğlu<br> Taha Eyup Korkmaz | View trading equipment and events functionality | 28.04.19<br/> Sunday @23.59 |
+| 8 | Baturalp Yörük<br> Emre Demircioğlu<br> Taha Eyup Korkmaz | View trading equipment and events functionality | 28.04.19<br/> Sunday @23.59 |
