@@ -29,6 +29,7 @@
 * [Milestone 1 (31.03.2019)](https://github.com/bounswe/bounswe2019group4/blob/master/deliverables/M1-Group4.pdf)
 ### Practice-API
 * [Documentation](https://github.com/bounswe/bounswe2019group4/wiki/Practice-API-Documentation)
+* [Supported Currency List](https://github.com/bounswe/bounswe2019group4/wiki/Supported-Currency-List)
 ### :telephone_receiver: Communication Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2019group4/wiki/Communication-Plan)
 ### :calendar: Meetings
