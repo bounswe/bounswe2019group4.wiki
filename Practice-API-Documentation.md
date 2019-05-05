@@ -16,4 +16,7 @@ http://api.dev.arkenstone.ml/t-equipments
         "USDPLN": 3.731504 ...
     }
 ## RealTime Single Foreign Exchange Rate
-This API returns the realtime exchange rate for any pair of digital currency (e.g., Bitcoin) or physical currency (e.g., USD).
+This endpoint returns the realtime exchange rate for any pair of digital currency (e.g., Bitcoin) or physical currency (e.g., USD).
+### Parameters
+- **Required** from_currency:
+- **Required** to_currency:
