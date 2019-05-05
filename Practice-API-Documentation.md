@@ -19,6 +19,7 @@ http://api.dev.arkenstone.ml/t-equipments
 This endpoint returns the realtime exchange rate for any pair of digital currency (e.g., Bitcoin) or physical currency (e.g., USD) at the moment.
 ### Parameters
 Parameters distinguished by "-" sign and first symbol is from_currency and the second symbol is to_currency parameter.
+Parameters shall be given as their forex codes.
 - **Required** _from_currency_ : The currency you would like to get the exchange rate for. It can either be a physical currency or digital/crypto currency.
 - **Required** _to_currency_ : The destination currency for the exchange rate. It can either be a physical currency or digital/crypto currency. 
 ### Example API Request:
