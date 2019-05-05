@@ -7,7 +7,7 @@ Practice-Api has three functionalities fetching real-time Forex data , fetching 
 Practice-Api provides a simple REST API with real-time exchange rates for 168 world currencies, delivering currency pairs in universally usable JSON format. Users may access real-time exchange rates using the Practice-API's t-equipments endpoint.Base currency is USD.
 Exchange rate data is refreshed every 60 minutes in this version.
 ### Example API Request:
-http://api.dev.arkenstone.ml/t-equipments
+
 ### Example API Response:
 {
         "USDAUD": 1.278342,
@@ -22,7 +22,7 @@ Parameters distinguished by "-" sign and first symbol is from_currency and the s
 - **Required from_currency** : The currency you would like to get the exchange rate for. It can either be a physical currency or digital/crypto currency.
 - **Required to_currency** : The destination currency for the exchange rate. It can either be a physical currency or digital/crypto currency. 
 ### Example API Request:
-http://api.dev.arkenstone.ml/t-equipments/USD-BTC
+
 ### Example API Response:
 {"rate":"USD/BTC","value":"0.00017213"}
 ## Supported Currency List
