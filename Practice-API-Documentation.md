@@ -21,4 +21,6 @@ This endpoint returns the realtime exchange rate for any pair of digital currenc
 - **Required** from_currency:The currency you would like to get the exchange rate for. It can either be a physical currency or digital/crypto currency.
 - **Required** to_currency:The destination currency for the exchange rate. It can either be a physical currency or digital/crypto currency. 
 ### Example API Request:
-http://api.dev.arkenstone.ml/t-equipments
+http://api.dev.arkenstone.ml/t-equipments/USD-BTC
+### Example API Response:
+{"rate":"USD/BTC","value":"0.00017213"}
