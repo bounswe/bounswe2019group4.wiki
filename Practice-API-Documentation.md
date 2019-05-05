@@ -25,7 +25,8 @@ Parameters distinguished by "-" sign and first symbol is from_currency and the s
 http://api.dev.arkenstone.ml/t-equipments/USD-BTC
 ### Example API Response:
 {"rate":"USD/BTC","value":"0.00017213"}
-
+## Supported Currency List
+A full list of supported currencies can be accessed through the [link](https://github.com/bounswe/bounswe2019group4/wiki/Supported-Currency-List)
 
 ## Events
 
