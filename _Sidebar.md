@@ -27,7 +27,7 @@
   * [Sequence Diagrams](https://github.com/bounswe/bounswe2019group4/wiki/Sequence-Diagrams)
 ### :checkered_flag: Milestones
 * [Milestone 1 (31.03.2019)](https://github.com/bounswe/bounswe2019group4/blob/master/deliverables/M1-Group4.pdf)
-### Practice-API
+### :baby: Practice-API
 * [Documentation](https://github.com/bounswe/bounswe2019group4/wiki/Practice-API-Documentation)
 * [Supported Currency List](https://github.com/bounswe/bounswe2019group4/wiki/Supported-Currency-List)
 ### :telephone_receiver: Communication Plan
