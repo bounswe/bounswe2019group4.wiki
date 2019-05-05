@@ -25,3 +25,15 @@ Parameters distinguished by "-" sign and first symbol is from_currency and the s
 http://api.dev.arkenstone.ml/t-equipments/USD-BTC
 ### Example API Response:
 {"rate":"USD/BTC","value":"0.00017213"}
+
+## Events
+
+Practice-Api provides a simple REST API by delivering economic events as array in universally usable JSON format. Users may access latest events using the Practice-API's events/list endpoint.
+
+### Example API Request:
+http://api.dev.arkenstone.ml/events/list
+### Example API Response:
+[
+       {"date":"2019-05-05T04:15:00",<br>
+"country":"Egypt",<br> "eventName":"Emirates NBD PMI", <br>"signifanceLevel":1,<br>"actual":"50.8",<br>"previous":"49.9",<br>"forecast":""}
+    ]
