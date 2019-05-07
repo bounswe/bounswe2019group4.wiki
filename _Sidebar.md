@@ -20,7 +20,6 @@
 * [Requirements Analysis](https://github.com/bounswe/bounswe2019group4/wiki/Requirements-Analysis)
 * [User Personas & Stories](https://github.com/bounswe/bounswe2019group4/wiki/User-Personas-&-Stories)
 * [User Scenarios & Mockups](https://github.com/bounswe/bounswe2019group4/wiki/User-Scenarios-&-Mockups)
-* [Practice-App API Documentation](https://github.com/bounswe/bounswe2019group4/wiki/Practice-API-Documentation)
 * **Diagrams**
   * [Use Case Diagram](https://github.com/bounswe/bounswe2019group4/wiki/Use-Case-Diagram)
   * [Class Diagram](https://github.com/bounswe/bounswe2019group4/wiki/Class-Diagram)
