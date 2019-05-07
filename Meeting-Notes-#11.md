@@ -1,7 +1,7 @@
 ## 1. Meeting Details
 * **Location:** Boğaziçi University, Computer Engineering Department, Lounge
 * **Date:** 07.05.19
-* **Time:** 17.15-17.45
+* **Time:** 17.00-17.45
 ### Participants
 * Bahadır Hocamoğlu (Communicator)
 * Baturalp Yörük
