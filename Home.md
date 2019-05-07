@@ -32,3 +32,4 @@ Group plans to communicate through face-to-face meetings at campus area on **Tue
 * [Meeting Notes #8](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%238)
 * [Meeting Notes #9](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%239)
 * [Meeting Notes #10](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%2310)
+* [Meeting Notes #11](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%2311)
