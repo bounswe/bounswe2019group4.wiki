@@ -31,7 +31,7 @@
   * Project plan
   * Evaluation of tools
   * API URL
-* **3.3** Decided to use LaTeX and for that, we can makeuse of our previous Milestone report template in Overleaf. 
+* **3.3** Decided to use LaTeX and for that, we can make use of our previous Milestone report template in Overleaf. 
 ## 4. Actions
 | **Act.No** |  **Person**   |     **Action**      |   **Deadline**  |
 | :---:    | :---:        | :---:              | :---:          |
