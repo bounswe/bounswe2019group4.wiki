@@ -26,7 +26,7 @@ Parameters shall be given as their forex codes.
 http://api.dev.arkenstone.ml/t-equipments/USD-BTC
 ### Example API Response:
 {"rate":"USD/BTC","value":"0.00017213"}
-## Supported Currency List
+### Supported Currency List
 A full list of supported currencies can be accessed through the [link](https://github.com/bounswe/bounswe2019group4/wiki/Supported-Currency-List)
 
 ## Events
@@ -40,3 +40,51 @@ http://api.dev.arkenstone.ml/events/list
        {"date":"2019-05-05T04:15:00",<br>
 "country":"Egypt",<br> "eventName":"Emirates NBD PMI", <br>"signifanceLevel":1,<br>"actual":"50.8",<br>"previous":"49.9",<br>"forecast":""}
     ]
+
+## Sign-Up
+
+Practise-Api provides their users to register to our system. 
+
+## Example API Request:
+POST to http://api.dev.arkenstone.ml/auth/signup
+
+Request.body {
+    name: 'ExampleName',
+    surname: 'ExampleSurname',
+    email: 'example@test.com',
+    password: 'examplepassword',
+    location: 'ExampleLocation',
+    isTrader: false
+}
+
+### Example API Response:
+
+{
+    name: 'ExampleName',
+    surname: 'ExampleSurname',
+    email: 'example@test.com',
+    location: 'ExampleLocation',
+    isTrader: false   
+}
+
+## Sign-Up
+
+Practise-Api provides their users to login to our system. 
+
+## Example API Request:
+POST to http://api.dev.arkenstone.ml/auth/login
+
+Request.body {
+    email: 'example@test.com',
+    password: 'examplepassword',
+}
+
+### Example API Response:
+
+{
+    name: 'ExampleName',
+    surname: 'ExampleSurname',
+    email: 'example@test.com',
+    location: 'ExampleLocation',
+    isTrader: false   
+}
