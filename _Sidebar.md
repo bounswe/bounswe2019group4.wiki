@@ -29,6 +29,7 @@
 ### :baby: Practice-API
 * [Documentation](https://github.com/bounswe/bounswe2019group4/wiki/Practice-API-Documentation)
 * [Supported Currency List](https://github.com/bounswe/bounswe2019group4/wiki/Supported-Currency-List)
+* [API Class Diagram](https://github.com/bounswe/bounswe2019group4/wiki/Practice-API-Class-Diagram)
 ### :telephone_receiver: Communication Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2019group4/wiki/Communication-Plan)
 ### :calendar: Meetings
