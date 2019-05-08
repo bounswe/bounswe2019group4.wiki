@@ -1,6 +1,6 @@
 # Practice-API Documentation
 
-Practice-Api has three functionalities fetching real-time Forex data , fetching latest economic events and Login/Sign up.
+Practice-Api has following functionalities fetching real-time Forex data, fetching latest economic event, login and sign up.
 
 ## Foreign Exchange Rates
 
