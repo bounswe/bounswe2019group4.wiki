@@ -45,8 +45,8 @@ http://api.dev.arkenstone.ml/events/list
 
 Practise-Api provides their users to register to our system. 
 
-## Example API Request:
-**POST** to http://api.dev.arkenstone.ml/auth/signup
+### Example API Request:
+**POST** to http://api.dev.arkenstone.ml/auth/signup<br>
 <br>
 Request.body {<br>
     **name**: 'ExampleName',<br>
@@ -71,8 +71,8 @@ Request.body {<br>
 
 Practise-Api provides their users to login to our system. 
 
-## Example API Request:
-**POST** to http://api.dev.arkenstone.ml/auth/login
+### Example API Request:
+**POST** to http://api.dev.arkenstone.ml/auth/login<br>
 <br>
 Request.body {<br>
     **email**: 'example@test.com',<br>
