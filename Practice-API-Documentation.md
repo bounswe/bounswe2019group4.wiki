@@ -73,18 +73,18 @@ Practise-Api provides their users to login to our system.
 
 ## Example API Request:
 POST to http://api.dev.arkenstone.ml/auth/login
-
-Request.body {
-    email: 'example@test.com',
-    password: 'examplepassword',
-}
+<br>
+Request.body {<br>
+    email: 'example@test.com',<br>
+    password: 'examplepassword',<br>
+}<br>
 
 ### Example API Response:
-
-{
-    name: 'ExampleName',
-    surname: 'ExampleSurname',
-    email: 'example@test.com',
-    location: 'ExampleLocation',
-    isTrader: false   
+<br>
+{<br>
+    name: 'ExampleName',<br>
+    surname: 'ExampleSurname',<br>
+    email: 'example@test.com',<br>
+    location: 'ExampleLocation',<br>
+    isTrader: false<br>
 }
