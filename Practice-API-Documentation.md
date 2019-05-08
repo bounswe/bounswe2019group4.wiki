@@ -46,45 +46,44 @@ http://api.dev.arkenstone.ml/events/list
 Practise-Api provides their users to register to our system. 
 
 ## Example API Request:
-POST to http://api.dev.arkenstone.ml/auth/signup
-
-Request.body {
-    name: 'ExampleName',
-    surname: 'ExampleSurname',
-    email: 'example@test.com',
-    password: 'examplepassword',
-    location: 'ExampleLocation',
-    isTrader: false
+**POST** to http://api.dev.arkenstone.ml/auth/signup
+<br>
+Request.body {<br>
+    **name**: 'ExampleName',<br>
+    **surname**: 'ExampleSurname',<br>
+    **email**: 'example@test.com',<br>
+    **password**: 'examplepassword',<br>
+    **location**: 'ExampleLocation',<br>
+    **isTrader**: false<br>
 }
 
 ### Example API Response:
 
-{
-    name: 'ExampleName',
-    surname: 'ExampleSurname',
-    email: 'example@test.com',
-    location: 'ExampleLocation',
-    isTrader: false   
+{<br>
+    **name**: 'ExampleName',<br>
+    **surname**: 'ExampleSurname',<br>
+    **email**: 'example@test.com',<br>
+    **location**: 'ExampleLocation',<br>
+    **isTrader**: false<br>
 }
 
-## Sign-Up
+## Login
 
 Practise-Api provides their users to login to our system. 
 
 ## Example API Request:
-POST to http://api.dev.arkenstone.ml/auth/login
+**POST** to http://api.dev.arkenstone.ml/auth/login
 <br>
 Request.body {<br>
-    email: 'example@test.com',<br>
-    password: 'examplepassword',<br>
+    **email**: 'example@test.com',<br>
+    **password**: 'examplepassword',<br>
 }<br>
 
 ### Example API Response:
-<br>
 {<br>
-    name: 'ExampleName',<br>
-    surname: 'ExampleSurname',<br>
-    email: 'example@test.com',<br>
-    location: 'ExampleLocation',<br>
-    isTrader: false<br>
+    **name**: 'ExampleName',<br>
+    **surname**: 'ExampleSurname',<br>
+    **email**: 'example@test.com',<br>
+    **location**: 'ExampleLocation',<br>
+    **isTrader**: false<br>
 }
