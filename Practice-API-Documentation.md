@@ -45,6 +45,12 @@ http://api.dev.arkenstone.ml/events/list
 
 Practise-Api provides their users to register to our system. 
 
+- **Required** _name_ : Name of user.
+- **Required** _surname_ : Surname of user.
+- **Required** _email_ : The email for registration, must be unique.
+- **Required** _password_ : The password for security.
+- **Required** _location_ : The location that you in.
+
 ### Example API Request:
 **POST** to http://api.dev.arkenstone.ml/auth/signup<br>
 <br>
@@ -70,6 +76,9 @@ Request.body {<br>
 ## Login
 
 Practise-Api provides their users to login to our system. 
+
+- **Required** _email_ : The registered email.
+- **Required** _password_ : The registered password.
 
 ### Example API Request:
 **POST** to http://api.dev.arkenstone.ml/auth/login<br>
