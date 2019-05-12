@@ -51,7 +51,7 @@ Practice-Api provides a simple REST API by delivering economic events as array i
 * Endpoint: /events/list
 ### Sample API request:
 ```
-http://api.dev.arkenstone.ml/events/list
+GET http://api.dev.arkenstone.ml/events/list
 ```
 ### Sample API response:
 ```
