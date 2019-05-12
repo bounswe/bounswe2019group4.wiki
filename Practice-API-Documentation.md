@@ -6,6 +6,8 @@ Practice-Api has three functionalities fetching real-time Forex data , fetching 
 
 Practice-Api provides a simple REST API with real-time exchange rates for 168 world currencies, delivering currency pairs in universally usable JSON format. Users may access real-time exchange rates using the Practice-API's t-equipments endpoint.Base currency is USD.
 Exchange rate data is refreshed every 60 minutes in this version.
+* Endpoint: /t-equipments/
+
 ### Sample API request:
 ```
 GET http://api.dev.arkenstone.ml/t-equipments
@@ -26,7 +28,9 @@ This endpoint returns the realtime exchange rate for any pair of digital currenc
 Parameters distinguished by "-" sign and first symbol is from_currency and the second symbol is to_currency parameter.
 Parameters shall be given as their forex codes.
 - **Required** _from_currency_ : The currency you would like to get the exchange rate for. It can either be a physical currency or digital/crypto currency.
-- **Required** _to_currency_ : The destination currency for the exchange rate. It can either be a physical currency or digital/crypto currency. 
+- **Required** _to_currency_ : The destination currency for the exchange rate. It can either be a physical currency or digital/crypto currency.
+* Endpoint: /t-equipments/:currencyA-:currencyB
+ 
 ### Sample API request:
 ```
 GET http://api.dev.arkenstone.ml/t-equipments/USD-BTC
@@ -44,7 +48,7 @@ A full list of supported currencies can be accessed through the [link](https://g
 ## Events
 
 Practice-Api provides a simple REST API by delivering economic events as array in universally usable JSON format. Users may access latest events using the Practice-API's events/list endpoint.
-
+* Endpoint: /events/list
 ### Sample API request:
 ```
 http://api.dev.arkenstone.ml/events/list
@@ -83,7 +87,18 @@ http://api.dev.arkenstone.ml/events/list
 ````
 ## Sign-Up
 
-Practice-Api provides their users to register to our system. 
+Practice-Api provides their users to register to our system.
+Users send their personal information required to signup to the system.
+* Endpoint: /auth/signup
+* Request Body: Application / JSON
+* Required parameters:
+     1. name: String
+     2. surname: String
+     3. email: String
+     4. password: String
+     5. location: String
+* Possible error codes:
+     1. 400: Duplicate email or missing parameter in request body
 
 ### Sample API request:
 ```
@@ -113,6 +128,14 @@ POST http://api.dev.arkenstone.ml/auth/signup
 ## Login
 
 Practice-Api provides their users to login to our system. 
+Users send their login credentials, which are email and password, to login to the system. The response contains a cookie they may use for further operations.
+* Endpoint: /auth/login
+* Request Body: Application / JSON
+* Required parameters:
+     1. email: String
+     2. password: String
+* Possible error codes:
+     1. 400: Missing parameter or nonexistent email-password pair
 
 ### Sample API request:
 ```
