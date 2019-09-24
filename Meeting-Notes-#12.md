@@ -33,8 +33,8 @@
 | :---:    | :---:        | :---:              | :---:          |
 |   1    | Cemal Aytekin | Analyze the previous work and ask if there is any unclear topic | 28.09.19<br/> Saturday @23.59 |
 |   2    | Gürkan Demir,<br> İsmail Levent Baş,<br> Cemal Aytekin | Analyze and update requirements | 28.09.19<br/> Saturday @23.59 |
-|   3    | Bahadır Hocamoğlu,<br> Ege Başural | Analyze and update mockups | 29.09.19<br/> Monday @23.59 |
-|   4    | Emre Demircioğlu,<br> Batural Yörük,<br> Elif Çalışkan | Analyze and update project plan | 29.09.19<br/> Monday @23.59 |
-| 5 | Bahadır Hocamoğlu,<br> Muhammed Bera Kaya,<br> Taha Eyup Korkmaz | Analyze and update design | 29.09.19<br/> Monday @23.59 |
-| 6 | Everyone | Decide on which development group to join | 29.09.19<br/> Monday @23.59 |
+|   3    | Bahadır Hocamoğlu,<br> Ege Başural | Analyze and update mockups | 30.09.19<br/> Monday @23.59 |
+|   4    | Emre Demircioğlu,<br> Batural Yörük,<br> Elif Çalışkan | Analyze and update project plan | 30.09.19<br/> Monday @23.59 |
+| 5 | Bahadır Hocamoğlu,<br> Muhammed Bera Kaya,<br> Taha Eyup Korkmaz | Analyze and update design | 30.09.19<br/> Monday @23.59 |
+| 6 | Everyone | Decide on which development group to join | 30.09.19<br/> Monday @23.59 |
 
