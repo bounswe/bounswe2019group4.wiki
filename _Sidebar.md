@@ -36,17 +36,7 @@
 ### :telephone_receiver: Communication Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2019group4/wiki/Communication-Plan)
 ### :calendar: Meetings
-* [Meeting Notes #1](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%231)
-* [Meeting Notes #2](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%232)
-* [Meeting Notes #3](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%233)
-* [Meeting Notes #4](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%234)
-* [Meeting Notes #5](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%235)
-* [Meeting Notes #6](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%236)
-* [Meeting Notes #7](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%237)
-* [Meeting Notes #8](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%238)
-* [Meeting Notes #9](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%239)
-* [Meeting Notes #10](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%2310)
-* [Meeting Notes #11](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%2311)
+* [CmpE 352 Meeting Notes](https://github.com/bounswe/bounswe2019group4/wiki/CmpE-352-Meeting-Notes)
 * [Meeting Notes #12](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%2312)
 ### :scroll: Assignments
 * [Assignment 1](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/assignment1.pdf)
