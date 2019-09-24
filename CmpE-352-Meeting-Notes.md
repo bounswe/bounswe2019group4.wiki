@@ -1,0 +1,12 @@
+## CMPE 352 Meeting Notes
+* [Meeting Notes #1](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%231)
+* [Meeting Notes #2](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%232)
+* [Meeting Notes #3](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%233)
+* [Meeting Notes #4](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%234)
+* [Meeting Notes #5](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%235)
+* [Meeting Notes #6](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%236)
+* [Meeting Notes #7](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%237)
+* [Meeting Notes #8](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%238)
+* [Meeting Notes #9](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%239)
+* [Meeting Notes #10](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%2310)
+* [Meeting Notes #11](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%2311)
