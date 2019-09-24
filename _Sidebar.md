@@ -4,11 +4,11 @@
 ### :house: Team Members
 * [Bahadır Hocamoğlu](https://github.com/bounswe/bounswe2019group4/wiki/Bahadır-Hocamoğlu) _(Communicator)_
 * [Baturalp Yörük](https://github.com/bounswe/bounswe2019group4/wiki/Baturalp-Yörük)
-* [Elif Çalışkan](https://github.com/bounswe/bounswe2019group4/wiki/Elif-%C3%87al%C4%B1%C5%9Fkan)
+* [Cemal Aytekin](https://github.com/bounswe/bounswe2019group4/wiki/Cemal-Aytekin)
 * [Ege Başural](https://github.com/bounswe/bounswe2019group4/wiki/Ege-Başural)
+* [Elif Çalışkan](https://github.com/bounswe/bounswe2019group4/wiki/Elif-%C3%87al%C4%B1%C5%9Fkan)
 * [Emre Demircioğlu](https://github.com/bounswe/bounswe2019group4/wiki/Emre-Demircio%C4%9Flu)
 * [Gürkan Demir](https://github.com/bounswe/bounswe2019group4/wiki/Gürkan-Demir)
-* [Cemal Aytekin](https://github.com/bounswe/bounswe2019group4/wiki/Cemal-Aytekin)
 * [İsmail Levent Baş](https://github.com/bounswe/bounswe2019group4/wiki/%C4%B0smail-Levent-Ba%C5%9F)
 * [Muhammed Bera Kaya](https://github.com/bounswe/bounswe2019group4/wiki/Muhammed-Bera-Kaya)
 * [Taha Eyup Korkmaz](https://github.com/bounswe/bounswe2019group4/wiki/Taha-Korkmaz)
