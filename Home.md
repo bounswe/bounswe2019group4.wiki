@@ -23,16 +23,6 @@ Group plans to communicate through face-to-face meetings at campus area on **Tue
 * [~~İbrahim Özgürcan Öztaş~~](https://github.com/bounswe/bounswe2019group4/wiki/%C4%B0brahim-%C3%96zg%C3%BCrcan-%C3%96zta%C5%9F)
 
 ### Meetings
-* [Meeting Notes #1](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%231)
-* [Meeting Notes #2](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%232)
-* [Meeting Notes #3](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%233)
-* [Meeting Notes #4](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%234)
-* [Meeting Notes #5](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%235)
-* [Meeting Notes #6](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%236)
-* [Meeting Notes #7](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%237)
-* [Meeting Notes #8](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%238)
-* [Meeting Notes #9](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%239)
-* [Meeting Notes #10](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%2310)
-* [Meeting Notes #11](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%2311)
+* [CmpE 352 Meeting Notes](https://github.com/bounswe/bounswe2019group4/wiki/CmpE-352-Meeting-Notes)
 * [Meeting Notes #12](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%2312)
 
