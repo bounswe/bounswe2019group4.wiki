@@ -39,14 +39,7 @@
 * [CmpE 352 Meeting Notes](https://github.com/bounswe/bounswe2019group4/wiki/CmpE-352-Meeting-Notes)
 * [Meeting Notes #12](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%2312)
 ### :scroll: Assignments
-* [Assignment 1](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/assignment1.pdf)
-* [Assignment 2](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/assignment2-Requirements_Elicitation.pdf)
-* [Assignment 3](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/assignment3-scenarios-mockups.pdf)
-* [Assignment 4](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/assignment4-software-design.pdf)
-* [Assignment 5](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/assignment5-Milestone_1.pdf)
-* [Assignment 6](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/assignment6-Project-Plan.pdf)
-* [Assignment 7](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/assignment7-Implementation.pdf)
-* [Assignment 8](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/assignments/assignment8-Milestone_2_Group_and_Personal_Deliverables1.pdf)
+* [CmpE352 Assignments](https://github.com/bounswe/bounswe2019group4/wiki/CmpE-352-Assignments)
 ### :black_nib: Homeworks
 * [Favourite Repositories](https://github.com/bounswe/bounswe2019group4/wiki/Favourite-Repositories)
 * [Brief Git Guide](https://github.com/bounswe/bounswe2019group4/wiki/Brief-Git-Guide)
