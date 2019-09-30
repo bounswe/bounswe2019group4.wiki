@@ -29,56 +29,74 @@
     * **1.1.1.1** Guests shall be able to search economic events, articles and trading equipment.
     * **1.1.1.2** Guests shall view the price of trading equipment.
     * **1.1.1.3** Guests shall read comments about trading equipment.
-  * #### **1.1.2 Login & Registration**
-    * **1.1.2.1 Registration**
-      * **1.1.2.1.1** User shall be able to choose between basic user and trading user.
-      * **1.1.2.1.2** Basic user shall provide name, surname, email and password.
-      * **1.1.2.1.3** Trading user shall additionally provide IBAN and TC identification number.
-      * **1.1.2.1.3** User shall provide location with Google Maps.
-      * **1.1.2.1.4** User shall validate account via e-mail.
-    * **1.1.2.2 Login**
-      * **1.1.2.2.1** User shall login via email and password provided upon registration.
-  * #### **1.1.3 User Follow System**
-    * **1.1.3.1** User shall be able to follow other users.
-    * **1.1.3.2** User shall be able to send following request to other users who have private profile.
-    * **1.1.3.3** User shall be able to accept following requests.
-    * **1.1.3.4** User shall be followed user upon accepting following request.
-  * #### **1.1.4 Trading Equipment**
-    * **1.1.4.1** User shall be able to follow trading equipment.
-    * **1.1.4.2** User shall be able to set alerts for certain levels of trading equipment.
-    * **1.1.4.3** User shall be able to comment on trading equipment.
-    * **1.1.4.4** Trading user shall be able to invest in trading equipment.
-  * #### **1.1.5 Profile**
-    * **1.1.5.1** User shall have a profile page.
-    * **1.1.5.2** Profile page shall have the prediction rate of user.
-    * **1.1.5.3** User shall be able to choose to be public user or private user.
-    * **1.1.5.4** Private users profile page content other than prediction rate shall be seen only by following users.
-    * **1.1.5.5** Public users profile page content shall be able to be seen by all other users.
-    * **1.1.5.6** Users shall see and edit their personal information in profile page.
-    * **1.1.5.7** Users shall view their old actions on their profile page. 
-  * #### **1.1.6 Articles**
-    * **1.1.6.1** User shall be able to share ideas about trading equipment as articles .
-    * **1.1.6.2** User shall be able to comment on articles.
-    * **1.1.6.3** User shall be able to rate articles.
-  * #### **1.1.7 Portfolio**
-    * **1.1.7.1** User shall have at least one portfolio
-    * **1.1.7.2** User shall be able to have different portfolios
-    * **1.1.7.3** User shall be able to rename portfolio
-    * **1.1.7.4** User shall be able to add trading equipment to portfolio
-    * **1.1.7.5** User shall be able to share portfolio in profile page
-    * **1.1.7.6** Other users shall be able to follow other user's portfolio.
-  * #### **1.1.8 My Investments Page**
-    * **1.1.8.1** Trading users shall have my investments page.
-    * **1.1.8.2** Basic users shall not have my investments page.
-    * **1.1.8.3** Trading users shall be able to invest on trading equipment in my investments page.
-    * **1.1.8.4** Trading users shall be able to create a buy order for a trading equipment for a specified rate in my investments page.
-    * **1.1.8.5** Trading users shall be able to set stop/loss limits on trading equipment in my investments page.
-  * #### **1.1.9 Profit/Loss Section**
-    * **1.1.9.1** Users shall have a profit/loss section.
-    * **1.1.9.2** Profit/loss section shall be private to each user.
-    * **1.1.9.3** User shall be able to see profit/loss in terms of currency chosen by user.
-    * **1.1.9.4** Users shall be able to manually enter investments to see calculated profit/loss .
-    * **1.1.9.5** Profit/loss section should include investments made in the platform by a trading user when calculating profit/loss.
+    * **1.1.1.4 Registration**
+      * **1.1.1.4.1** User shall be able to choose between basic user and trading user.
+      * **1.1.1.4.2** Basic user shall provide name, surname, email and password.
+      * **1.1.1.4.3** Trading user shall additionally provide IBAN and TC identification number.
+      * **1.1.1.4.4** User shall provide location with Google Maps.
+      * **1.1.1.4.5** User shall validate account via e-mail.  *          
+      * **1.1.1.4.6** Users shall be able to register via their Google accounts.
+
+  * #### **1.1.2 Registered Users**
+    * #### **1.1.2.1 Login**
+      * **1.1.2.1.1** User shall login via email and password provided upon registration.
+      * **1.1.2.1.2** User shall login via Google account.
+      * **1.1.2.1.3** Users shall be able to reset their passwords if they forget their passwords by clicking "Forget password?" button.
+    * #### **1.1.2.2 User Follow System**
+      * **1.1.2.2.1** User shall be able to follow other users.
+      * **1.1.2.2.2** User shall be able to send following request to other users who have private profile.
+      * **1.1.2.2.3** Users shall be able to accept or reject following requests.
+      * **1.1.2.2.4** User shall be followed user upon accepting following request.
+    
+    * #### **1.1.2.3 Trading Equipment**
+      * **1.1.2.3.1** User shall be able to follow trading equipment.
+      * **1.1.2.3.2** User shall be able to set alerts for certain levels of trading equipment.
+      * **1.1.2.3.3** User shall be able to comment on trading equipment.
+      * **1.1.2.3.4** Trading user shall be able to invest in trading equipment.
+  
+    * #### **1.1.2.4 Profile**
+      * **1.1.2.4.1** User shall have a profile page.
+      * **1.1.2.4.2** Profile page shall have the prediction rate of user.
+      * **1.1.2.4.3** User shall be able to choose to be public user or private user.
+      * **1.1.2.4.4** Private users profile page content other than prediction rate shall be seen only by following users.
+      * **1.1.2.4.5** Public users profile page content shall be able to be seen by all other users.
+      * **1.1.2.4.6** Users shall see and edit their personal information in profile page.
+      * **1.1.2.4.7** Users shall view their old actions on their profile page. 
+      * **1.1.2.4.8** Users shall be able to reach their own followers and followings list in their profile page.
+  
+    * #### **1.1.2.5 Articles**
+      * **1.1.2.5.1** User shall be able to share ideas about trading equipment as articles .
+      * **1.1.2.5.2** User shall be able to comment on articles.
+      * **1.1.2.5.3** User shall be able to rate articles.
+  
+    * #### **1.1.2.6 Portfolio**
+      * **1.1.2.6.1** User shall have at least one portfolio
+      * **1.1.2.6.2** User shall be able to have different portfolios
+      * **1.1.2.6.3** User shall be able to rename portfolio
+      * **1.1.2.6.4** Users shall be able to add or remove trading equipments from/to portfolio.
+      * **1.1.2.6.5** User shall be able to share portfolio in profile page
+      * **1.1.2.6.6** Other users shall be able to follow other user's portfolio.
+      * **1.1.2.6.7** Users shall be able to create/delete their portfolios.
+  
+    * #### **1.1.2.7 My Investments Page**
+      * **1.1.2.7.1** Trading users shall have my investments page.
+      * **1.1.2.7.2** Basic users shall not have my investments page.
+      * **1.1.2.7.3** Trading users shall be able to invest on trading equipment in my investments page.
+      * **1.1.2.7.4** Trading users shall be able to create a buy order for a trading equipment for a specified rate in my investments page.
+      * **1.1.2.7.5** Trading users shall be able to set stop/loss limits on trading equipment in my investments page.
+  
+    * #### **1.1.2.8 Profit/Loss Section**
+      * **1.1.2.8.1** Users shall have a profit/loss section.
+      * **1.1.2.8.2** Profit/loss section shall be private to each user.
+      * **1.1.2.8.3** User shall be able to see profit/loss in terms of currency chosen by user.
+      * **1.1.2.8.4** Users shall be able to manually enter investments to see calculated profit/loss .
+      * **1.1.2.8.5** Profit/loss section should include investments made in the platform by a trading user when calculating profit/loss.
+  
+    * #### **1.1.2.9 Events**
+    * **1.1.2.9.1** Users shall be able to see events fetched from third parties.
+    * **1.1.2.9.2** Users shall be able to comment on events.
+    * **1.1.2.9.3** Users shall be able to filter events by its currency, significance level, location etc.
+    * **1.1.2.9.4** Users shall be able to set an alarm to a specific event.
 
 * ### **1.2 System Requirements**
   * #### **1.2.1 Trading Equipment**
@@ -88,20 +106,26 @@
       * **1.2.1.1.3** Amount change compared with previous close
       * **1.2.1.1.4** Day's range
       * **1.2.1.1.5** Moving averages
-  * #### **1.2.2 Recommendation & Notification**                                                                          
-    * **1.2.2.1** System shall recommend users, portfolios, articles and trading equipment to users based on their history in the system.
-    * **1.2.2.2** System shall send notification to users according to their alerts.
-    * **1.2.2.3** System shall notify trading users according to a transaction which is made because of stop/loss limit.
-  * #### **1.2.3 Search**
-    * **1.2.3.1** System shall provide searching for users, trading equipment and economic events.
-    * **1.2.3.2** System shall support semantic search.
-    * **1.2.3.3** System shall sort search results by their significance level and location.
-    * **1.2.3.4** System shall also sort users according to their prediction success rate
-  * #### **1.2.4 Events**
-    * **1.2.4.1** System shall have events page which contains economic events.
-    * **1.2.4.2** Events shall be able to have different significance levels
-    * **1.2.4.3** Events shall have numerical results.
-
+  
+    * #### **1.2.2 Recommendation & Notification**                                                                          
+      * **1.2.2.1** System shall recommend users, portfolios, articles and trading equipment to users based on their history in the system.
+      * **1.2.2.2** System shall provide a notification mechanism which lets traders to get notified (or alerted) about certain levels of trading equipment.
+      * **1.2.2.3** System shall notify trading users according to a transaction which is made because of stop/loss limit.
+  
+    * #### **1.2.3 Search**
+      * **1.2.3.1** System shall provide searching for users, trading equipment and economic events.
+      * **1.2.3.2** System shall support semantic search.
+      * **1.2.3.3** System shall sort search results by their significance level and location.
+      * **1.2.3.4** System shall also sort users according to their prediction success rate
+    
+    * #### **1.2.4 Events**
+      * **1.2.4.1** System shall have events page which contains economic events.
+      * **1.2.4.2** System shall be able to provide different significance levels for events.
+      * **1.2.4.3** System shall provide numerical results for events.
+   
+    * ### **1.2.5 User Authentication**
+      * **1.2.5.1** A confirmation link shall be sent to the users' email address for authentication
+      * **1.2.5.2** After clicking the confirmation link, users shall be registered to their account and logged in automatically.
 
 ## **2. Nonfunctional Requirements**
 * ### **2.1 Security and Reliability**
