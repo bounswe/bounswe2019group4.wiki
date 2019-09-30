@@ -1,1 +1,0 @@
-You can reach our project plan, [here](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/project_plan/Project%20Arken_v4.pdf).
