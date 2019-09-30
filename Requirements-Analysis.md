@@ -93,10 +93,10 @@
       * **1.1.2.8.5** Profit/loss section should include investments made in the platform by a trading user when calculating profit/loss.
   
     * #### **1.1.2.9 Events**
-    * **1.1.2.9.1** Users shall be able to see events fetched from third parties.
-    * **1.1.2.9.2** Users shall be able to comment on events.
-    * **1.1.2.9.3** Users shall be able to filter events by its currency, significance level, location etc.
-    * **1.1.2.9.4** Users shall be able to set an alarm to a specific event.
+      * **1.1.2.9.1** Users shall be able to see events fetched from third parties.
+      * **1.1.2.9.2** Users shall be able to comment on events.
+      * **1.1.2.9.3** Users shall be able to filter events by its currency, significance level, location etc.
+      * **1.1.2.9.4** Users shall be able to set an alarm to a specific event.
 
 * ### **1.2 System Requirements**
   * #### **1.2.1 Trading Equipment**
@@ -123,7 +123,7 @@
       * **1.2.4.2** System shall be able to provide different significance levels for events.
       * **1.2.4.3** System shall provide numerical results for events.
    
-    * ### **1.2.5 User Authentication**
+    * #### **1.2.5 User Authentication**
       * **1.2.5.1** A confirmation link shall be sent to the users' email address for authentication
       * **1.2.5.2** After clicking the confirmation link, users shall be registered to their account and logged in automatically.
 
