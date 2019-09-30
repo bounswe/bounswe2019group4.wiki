@@ -16,7 +16,9 @@
 
 ### :computer: Projects
 * [Project Description](https://github.com/bounswe/bounswe2019group4/blob/master/wiki-assets/project-description-Spring20182019_TradersPlatform.pdf)
-* [Project Plan](https://github.com/bounswe/bounswe2019group4/wiki/Project-Plan)
+* **Project Plans**
+  * [Project Plan (CmpE 352)](https://github.com/bounswe/bounswe2019group4/wiki/Project-Plan-(CmpE-352))
+  * [Project Plan (CmpE 451)](https://github.com/bounswe/bounswe2019group4/wiki/Project-Plan-(CmpE-451))
 * [Questions and Answers about Project](https://github.com/bounswe/bounswe2019group4/wiki/Questions-and-Answers-about-Project)
 * [Requirements Analysis](https://github.com/bounswe/bounswe2019group4/wiki/Requirements-Analysis)
 * [User Personas & Stories](https://github.com/bounswe/bounswe2019group4/wiki/User-Personas-&-Stories)
