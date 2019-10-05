@@ -8,7 +8,7 @@ Group plans to communicate through face-to-face meetings at campus area on **Tue
 
 ### Team Members
 
-![](https://user-images.githubusercontent.com/38817347/53041478-29f1e180-3495-11e9-8def-ce686ad680ee.jpg)
+![Image from iOS](https://user-images.githubusercontent.com/17166724/66251261-1743c880-e757-11e9-995e-9eb2cc606b69.jpg)
 
 * [Bahadır Hocamoğlu](https://github.com/bounswe/bounswe2019group4/wiki/Bahad%C4%B1r-Hocamo%C4%9Flu) _(Communicator)_
 * [Elif Çalışkan](https://github.com/bounswe/bounswe2019group4/wiki/Elif-%C3%87al%C4%B1%C5%9Fkan)
