@@ -42,6 +42,7 @@
       * **1.1.2.1.1** User shall login via email and password provided upon registration.
       * **1.1.2.1.2** User shall login via Google account.
       * **1.1.2.1.3** Users shall be able to reset their passwords if they forget their passwords by clicking "Forget password?" button.
+      * **1.1.2.1.4** Users shall be able to logout.
     * #### **1.1.2.2 User Follow System**
       * **1.1.2.2.1** User shall be able to follow other users.
       * **1.1.2.2.2** User shall be able to send following request to other users who have private profile.
