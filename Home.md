@@ -26,4 +26,5 @@ Group plans to communicate through face-to-face meetings at campus area on **Tue
 * [CmpE 352 Meeting Notes](https://github.com/bounswe/bounswe2019group4/wiki/CmpE-352-Meeting-Notes)
 * [Meeting Notes #12](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%2312)
 * [Meeting Notes #13](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%2313)
+* [Android Meetings](https://github.com/bounswe/bounswe2019group4/wiki/Android-Meetings)
 
