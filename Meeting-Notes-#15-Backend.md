@@ -21,6 +21,6 @@
 | 2 | Bahadır Hocamoğlu | Deployment before first milestone | 21.10.19<br/> Monday @23.59 |
 | 3 | Gürkan Demir | Write get Trading Equipment function | 21.10.19<br/> Monday @23.59 |
 | 4 | Cemal Aytekin | Write time interval function to get Events from 3rd party API | 21.10.19<br/> Monday@23.59 |
-| 5 | Cemal Aytekin | Write filter function to get Events from 3rd party API | 21.10.19<br/> Monday@23.59 |
+| 5 | Cemal Aytekin | Write filter function to Trading Equipment | 21.10.19<br/> Monday@23.59 |
 
 
