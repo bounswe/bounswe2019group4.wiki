@@ -8,18 +8,19 @@
 * Cemal Aytekin
 
 ## 2. Agenda
-* **2.1** ...
-* **2.2** ...
+* **2.1** Go over last week's customer review and finish the Event part.
+* **2.2** Divide this weeks workload to each team member according to project plan.
 ## 3. Discussions
-* **3.1** ...
-* **3.2** ...
+* **3.1** Finding 3rd party API to get Trading Equipment
+* **3.2** Went over project plan to decide on this week's exact job: Trading Equipment.
 * **3.3** ...
 ## 4. Actions
 | **Act.No** |  **Person**   |     **Action**      |   **Deadline**  |
 | :---:    | :---:        | :---:              | :---:          |
-| 1 | Bahadır Hocamoğlu| ... | 21.10.19<br/> Monday @23.59 |
-| 2 | Gürkan Demir | ... | 21.10.19<br/> Monday @23.59 |
-| 3 | Cemal Aytekin | ... | 21.10.19<br/> Monday@23.59 |
-
+| 1 | Bahadır Hocamoğlu | Pagination for Events| 21.10.19<br/> Monday @23.59 |
+| 2 | Bahadır Hocamoğlu | Deployment before first milestone | 21.10.19<br/> Monday @23.59 |
+| 3 | Gürkan Demir | Write get Trading Equipment function | 21.10.19<br/> Monday @23.59 |
+| 4 | Cemal Aytekin | Write time interval function to get Events from 3rd party API | 21.10.19<br/> Monday@23.59 |
+| 5 | Cemal Aytekin | Write filter function to get Events from 3rd party API | 21.10.19<br/> Monday@23.59 |
 
 
