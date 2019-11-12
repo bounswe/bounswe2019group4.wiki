@@ -5,6 +5,7 @@
 ### Participants
 * Taha Korkmaz
 * Ege Başural
+* Muhammed Bera Kaya
 
 ## 2. Agenda
 * **2.1** Go over last week's customer review and finish the profile page for frontend.
