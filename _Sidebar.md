@@ -46,6 +46,7 @@
 * [Meeting Notes #13](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%2313)
 * [Android Meetings](https://github.com/bounswe/bounswe2019group4/wiki/Android-Meetings)
 * [Backend Meetings](https://github.com/bounswe/bounswe2019group4/wiki/Backend-Meetings)
+* [Frontend Meetings](https://github.com/bounswe/bounswe2019group4/wiki/Frontend-Meetings)
 
 ### :scroll: Assignments
 * [CmpE352 Assignments](https://github.com/bounswe/bounswe2019group4/wiki/CmpE-352-Assignments)
