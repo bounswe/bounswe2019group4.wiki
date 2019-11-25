@@ -17,8 +17,8 @@
 | **Act.No** |  **Person**   |     **Action**      |   **Deadline**  |
 | :---:    | :---:        | :---:              | :---:          |
 | 1 | Bahadır Hocamoğlu | Continue semantic search | 18.11.19<br/> Monday @23.59 |
-| 3 | Cemal Aytekin | Continue portfolio | 18.11.19<br/> Monday@23.59 |
-| 5 | Gürkan Demir | Add request body field validation| 18.11.19<br/> Monday@23.59 |
+| 2 | Cemal Aytekin | Continue portfolio | 18.11.19<br/> Monday@23.59 |
+| 3 | Gürkan Demir | Add request body field validation| 18.11.19<br/> Monday@23.59 |
 
 
 
