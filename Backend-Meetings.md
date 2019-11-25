@@ -3,3 +3,5 @@
 * [Meeting #16](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%2316-Backend)
 * [Meeting #17](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%2317-Backend)
 * [Meeting #18](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%2318-Backend)
+* [Meeting #19](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%2319-Backend)
+* [Meeting #20](https://github.com/bounswe/bounswe2019group4/wiki/Meeting-Notes-%2320-Backend)
