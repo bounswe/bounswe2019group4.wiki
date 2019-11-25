@@ -34,20 +34,20 @@
       * **1.1.1.4.2** Basic user shall provide name, surname, email and password.
       * **1.1.1.4.3** Trading user shall additionally provide IBAN and TC identification number.
       * **1.1.1.4.4** User shall provide location with Google Maps.
-      * **1.1.1.4.5** User shall validate account via e-mail.  *          
+      * **1.1.1.4.5** User shall validate account via e-mail.
       * **1.1.1.4.6** Users shall be able to register via their Google accounts.
 
   * #### **1.1.2 Registered Users**
     * #### **1.1.2.1 Login**
       * **1.1.2.1.1** User shall login via email and password provided upon registration.
       * **1.1.2.1.2** User shall login via Google account.
-      * **1.1.2.1.3** Users shall be able to reset their passwords if they forget their passwords by clicking "Forget password?" button.
+      * **1.1.2.1.3** User shall be able to rese password if they forget it, by clicking "Forget password?" button. An email containing the link for resetting password is sent. User resets its password by using the link that can be used only once.
       * **1.1.2.1.4** Users shall be able to logout.
     * #### **1.1.2.2 User Follow System**
       * **1.1.2.2.1** User shall be able to follow other users.
-      * **1.1.2.2.2** User shall be able to send following request to other users who have private profile.
-      * **1.1.2.2.3** Users shall be able to accept or reject following requests.
-      * **1.1.2.2.4** User shall be followed user upon accepting following request.
+      * **1.1.2.2.2** User shall be able to send follow request to other users who have private profile.
+      * **1.1.2.2.3** User shall be able to accept or reject follow requests.
+      * **1.1.2.2.4** User shall be able to be followed by another user upon accepting their follow request.
     
     * #### **1.1.2.3 Trading Equipment**
       * **1.1.2.3.1** User shall be able to follow trading equipment.
@@ -57,7 +57,7 @@
   
     * #### **1.1.2.4 Profile**
       * **1.1.2.4.1** User shall have a profile page.
-      * **1.1.2.4.2** Profile page shall have the prediction rate of user.
+      * **1.1.2.4.2** Profile page shall have the prediction rate of the user for all trading equipment options.
       * **1.1.2.4.3** User shall be able to choose to be public user or private user.
       * **1.1.2.4.4** Private users profile page content other than prediction rate shall be seen only by following users.
       * **1.1.2.4.5** Public users profile page content shall be able to be seen by all other users.
