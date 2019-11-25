@@ -125,16 +125,15 @@
       * **1.2.4.3** System shall provide numerical results for events.
    
     * #### **1.2.5 User Authentication**
-      * **1.2.5.1** A confirmation link shall be sent to the users' email address for authentication
-      * **1.2.5.2** After clicking the confirmation link, users shall be registered to their account and logged in automatically.
+      * **1.2.5.1** An email verification link shall be sent to the users' email address for verification. After clicking the link, users' email address shall be verified.
 
 ## **2. Nonfunctional Requirements**
 * ### **2.1 Security and Reliability**
-    * **2.1.1** User data shall be processed according to 'Law on the Protection of Personal Data'.
+    * **2.1.1** User data shall be processed according to 'Law on the Protection of Personal Data (KVKK)'.
     * **2.1.2** User's password shall be stored with encryption in the database.
     * **2.1.3** User shall get notification emails when changing their password.
-    * **2.1.4** Weekly backups shall be taken in order to ensure data is safe and sound.
-    * **2.1.5** In any case of server failure or any other need, the system shall be restored with any backup.
+    * **2.1.4** Weekly backups of every table in the database shall be taken in order to ensure data is safe and sound.
+    * **2.1.5** In case of server failure or any other need, the system shall be restored with the latest backup. Also, the data of the financial transactions that occurred after the time that backup is taken shall be recollected from the financial institutions involved.
 
 * ### **2.2 Performance**
     * **2.2.1** The system should be able to respond to requests within 3 seconds.
@@ -142,14 +141,14 @@
     * **2.2.3** The system shall be able to serve at least 100000 members.
 
 * ### **2.3 Availability**
-    * **2.3.1** The system shall be accessible on both native Android and web platform.
+    * **2.3.1** The system shall be accessible on both native Android and web platforms, including Google Chrome v60, Mozilla Firefox v57 and Microsoft Edge v18.
     * **2.3.2** The system shall support English language.
     * **2.3.3** The system should be available 99% of the time.
     * **2.3.4** In the case of failure, the system should recover in at most 30 minutes.
     * **2.3.5** The system shall support Turkish characters.
 
 * ### **2.4 Annotations**
-    * **2.4.1** The annotations shall be designed according to <a href="W3C web annotation data model" target="_blank">W3C web annotation data model</a>.
+    * **2.4.1** The annotations shall be designed according to <a href="https://www.w3.org/TR/annotation-protocol/" target="_blank">W3C web annotation protocol</a>.
     * **2.4.2** The annotations shall be tested by the test team to ensure that they work correctly.
 
 * ### **2.5 Database**
