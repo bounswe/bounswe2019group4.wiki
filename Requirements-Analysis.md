@@ -1,23 +1,23 @@
 # Glossary
 **Application**: The whole project as seen by guests, members and users.<br/>
-**Article**: Text written by user about trading equipment.<br/>
-**Basic User**: Signed up user who can't perform investments inside the application, can be chosen during sign up.<br/>
-**Comment**: A body of text, image or links shared in response to an article.<br/>
-**Database**: An organized collection of data.<br/>
-**Day's Range**:  The range in which a trading equipment traded.  For example, a day's range that reads "48.50-51.25" means that the lowest price the trading equipment reached that day was $48.50/share and the highest price was $51.25.<br/>
-**Event**: Events about economy that occurred and posted inside the application, will have a numeric result.<br/>
+**Article**: Text written by a user about trading equipment<br/>
+**Basic User**: Signed-up user who can't perform investments inside the application, can be chosen during sign up<br/>
+**Comment**: A body of text, image or links shared in response to an article<br/>
+**Database**: An organized collection of data<br/>
+**Day's Range**:  The range in which trading equipment is traded.  For example, a day's range that reads "48.50-51.25" means that the lowest price the trading equipment reached that day was $48.50/share and the highest price was $51.25.<br/>
+**Event**: Events about an economy that occurred and posted inside the application, will have a numeric result<br/>
 **Followed User**: A user who accepted other users following request.<br/>
-**Following User** A user who's following request has been accepted by other user.<br/>
+**Following User** A user who's following request has been accepted by another user.<br/>
 **Guest**: Unregistered person.<br/>
 **Moving Average**: A succession of averages derived from successive segments (typically of constant size and overlapping) of a series of values. <br/>
-**Profile Page**: A page where user can see information about user and additionally change the information if it's their own profile page.<br/>
+**Profile Page**: A page where user can see information about a user and additionally change the information if it's their profile page.<br/>
 **Prediction Rate**: A rate showed on user's profile page, calculated by their past predictions.<br/>
-**Previous Close**: What the price of a trading equipment was when the market closed on the previous trading day.<br/>
+**Previous Close**: What the price of trading equipment was when the market closed on the previous trading day<br/>
 **Semantic Search**: A prediction system to improve search accuracy by understanding the searcher's intent and the contextual meaning of terms as they appear in the searchable dataspace.<br/>
 **Significance level**: A rating system that describes the importance of an event.<br/>
 **System**: The whole project, including design and functionalities.<br/>
 **Trading Equipment**: Indices, stocks, ETFs, commodities, currencies, funds, bonds and cryptocurrencies.<br/>
-**Trading User**: Signed up user who can make investments inside the application, can be chosen during sign up.<br/>
+**Trading User**: Signed-up user who can make investments inside the application, can be chosen during sign up.<br/>
 **User**: Registered basic user or trading user.<br/>
 
 # **Project Requirements**
@@ -26,7 +26,7 @@
 ## **1. Functional Requirements**
 * ### **1.1 User Requirements**
   * #### **1.1.1 Guests**
-    * **1.1.1.1** Guests shall be able to search economic events, articles and trading equipment.
+    * **1.1.1.1** Guests shall be able to search economic events, articles, and trading equipment.
     * **1.1.1.2** Guests shall view the price of trading equipment.
     * **1.1.1.3** Guests shall read comments about trading equipment.
     * **1.1.1.4 Registration**
@@ -113,18 +113,18 @@
     * #### **1.2.2 Recommendation & Notification**                                                                          
       * **1.2.2.1** System shall recommend users, portfolios, articles and trading equipment to users based on their history of search, trading equipment interactions and follows in the system.
       * **1.2.2.2** System shall provide a notification mechanism which lets traders to get notified (or alerted) about certain levels of trading equipment.
-      * **1.2.2.3** System shall provide a notification settings interface which lets traders to set their notifications about certain levels of trading equipment.
-      * **1.2.2.4** System shall notify trading users according to a transaction which is made because of stop/loss limit.
+      * **1.2.2.3** System shall provide a notification settings interface that lets traders set their notifications about certain levels of trading equipment and success of their buy/sell orders.
+      * **1.2.2.4** System shall notify trading users according to a transaction that is made because of the stop/loss limit.
   
     * #### **1.2.3 Search**
-      * **1.2.3.1** System shall provide searching for users, trading equipment, articles and economic events.
+      * **1.2.3.1** System shall provide searching for users, trading equipment, articles, and economic events.
       * **1.2.3.2** System shall support semantic search.
-      * **1.2.3.3** System shall sort search results by their significance level and location.
+      * **1.2.3.3** System shall sort events in search results by their significance level.
       * **1.2.3.4** System shall also sort users according to their general prediction success rate.
     
     * #### **1.2.4 Events**
       * **1.2.4.1** System shall have events page which contains economic events.
-      * **1.2.4.2** System shall be able to provide different significance levels for events.
+      * **1.2.4.2** System shall be able to provide different significance levels for events. The assignment of significance levels might be done by an external API.
       * **1.2.4.3** System shall provide numerical results for events.
    
     * #### **1.2.5 User Authentication**
