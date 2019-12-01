@@ -72,12 +72,12 @@
       * **1.1.2.5.3** User shall be able to rate articles, from 1(worst) to 5(best).
   
     * #### **1.1.2.6 Portfolio**
-      * **1.1.2.6.1** User shall have at least one portfolio
-      * **1.1.2.6.2** User shall be able to have different portfolios
-      * **1.1.2.6.3** User shall be able to rename portfolio
+      * **1.1.2.6.1** User shall have at least one portfolio.
+      * **1.1.2.6.2** User shall be able to have different portfolios.
+      * **1.1.2.6.3** User shall be able to rename portfolio.
       * **1.1.2.6.4** Users shall be able to add trading equipment to portfolio.
       * **1.1.2.6.5** Users shall be able to remove trading equipment from portfolio.
-      * **1.1.2.6.6** User shall be able to share portfolio in profile page
+      * **1.1.2.6.6** User shall be able to share portfolio in profile page.
       * **1.1.2.6.7** Other users shall be able to follow other public user's portfolio.
       * **1.1.2.6.8** Users shall be able to create their portfolios.
       * **1.1.2.6.9** Users shall be able to delete their portfolios.
