@@ -24,5 +24,6 @@
 | 1 | Baturalp Yörük | Continue implementing the search feature | 09.12.19<br/> Monday @23.59 |
 | 2 | Elif Çalışkan | Start implementing portfolio functionality | 09.12.19<br/> Monday @23.59 |
 | 3 | İsmail Levent Baş | Finish designing remaining screens of the application | 09.12.19<br/> Monday @23.59 |
-| 4 | Emre Demircioğlu |  | 09.12.19<br/> Monday @23.59 |
-| 5 | İsmail Levent Baş | Help frontend team with design| 09.12.19<br/> Monday @23.59 |
+| 4 | Emre Demircioğlu | Add rate article feature | 09.12.19<br/> Monday @23.59 | 
+| 5 | Emre Demircioğlu | Start implementing investment feature | 09.12.19<br/> Monday @23.59 | 
+| 6 | İsmail Levent Baş | Help frontend team with design| 09.12.19<br/> Monday @23.59 |
