@@ -34,6 +34,7 @@
 * **CmpE451**
   * [Milestone 1 (27.10.2019)](https://github.com/bounswe/bounswe2019group4/blob/master/deliverables/cmpe451/group4-cmpe451-milestone1.pdf)
   * [Milestone 2 (26.11.2019)](https://github.com/bounswe/bounswe2019group4/blob/master/deliverables/cmpe451/group4-cmpe451-milestone2.pdf)
+  * [Final Milestone (24.12.2019)](https://github.com/bounswe/bounswe2019group4/blob/master/deliverables/cmpe451/group4-cmpe451-final-milestone.pdf)
 ### :baby: Practice-API
 * [Documentation](https://github.com/bounswe/bounswe2019group4/wiki/Practice-API-Documentation)
 * [Supported Currency List](https://github.com/bounswe/bounswe2019group4/wiki/Supported-Currency-List)
